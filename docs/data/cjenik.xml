@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-11-28T06:05:40.864Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-11-29T06:05:44.934Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>75</brojPohrane>
-    <datumCjenika>28. 11. 2026.</datumCjenika>
+    <brojPohrane>76</brojPohrane>
+    <datumCjenika>29. 11. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -44191,7 +44191,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110593436</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -61621,7 +61621,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110652324</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SAR60_WHITE-38</sifra>
@@ -152753,6 +152753,34 @@
   </proizvod>
   <proizvod>
     <naziv>KUĆNE PAPUČE</naziv>
+    <sifra>WLFP0207_GREY</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>13.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>13.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/kucne-papuce-proizvod-9955/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP0207_GREY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KUĆNE PAPUČE</naziv>
     <sifra>WLFP0207_NAVY</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -161938,7 +161966,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110707543</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_BLACK-39</sifra>
@@ -162162,7 +162190,7 @@
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110683410</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_BLACK-46</sifra>
@@ -165886,7 +165914,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110658548</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -168980,7 +169008,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110025630</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-39</sifra>
@@ -169330,14 +169358,14 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110473769</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-45</sifra>
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110473776</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-46</sifra>
@@ -170009,7 +170037,7 @@
         <velicina>42</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -174048,7 +174076,7 @@
         <velicina>37</velicina>
         <boja>ljubicasta</boja>
         <barkod>1100110712202</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>LTF261F401_LILA-38</sifra>
@@ -228675,83 +228703,6 @@
         <sifra>WLFP193_GREY-41</sifra>
         <velicina>41</velicina>
         <boja>pink]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW KUĆNE PAPUČE</naziv>
-    <sifra>WLFP0207_GREY</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>9.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>13.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>13.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Papuče</kategorija>
-    <poveznica>https://woolf.hr/kucne-papuce-proizvod-9955/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP0207_GREY-37</sifra>
-        <velicina>37</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-38</sifra>
-        <velicina>38</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-39</sifra>
-        <velicina>39</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-40</sifra>
-        <velicina>40</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-41</sifra>
-        <velicina>41</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-42</sifra>
-        <velicina>42</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-43</sifra>
-        <velicina>43</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP0207_GREY-44</sifra>
-        <velicina>44</velicina>
-        <boja>crna]]&gt;&lt;![CDATA[siva</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
@@ -292838,7 +292789,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110538055</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-38</sifra>
@@ -292852,7 +292803,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110538079</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-40</sifra>
@@ -293167,7 +293118,7 @@
         <velicina>37</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110546227</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4350_FLOWER_WHT-38</sifra>
@@ -294616,7 +294567,7 @@
         <velicina>40</velicina>
         <boja>crna]]&gt;&lt;![CDATA[siva</boja>
         <barkod>1100110606808</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0032201_BLACK-41</sifra>
@@ -297017,7 +296968,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>108_1WHITE-41</sifra>
@@ -297178,7 +297129,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-37</sifra>
