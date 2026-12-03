@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-02T00:15:31.837Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-03T05:32:07.853Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>79</brojPohrane>
-    <datumCjenika>02. 12. 2026.</datumCjenika>
+    <brojPohrane>80</brojPohrane>
+    <datumCjenika>03. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -157,14 +157,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>149.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
     <barkod>6971669786397</barkod>
     <eanBarkod>6971669786397</eanBarkod>
     <baznaCijena>149.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -325,14 +325,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>249.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>179.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>179.00</cijenaZaJedinicuMjere>
     <barkod>6971669784508</barkod>
     <eanBarkod>6971669784508</eanBarkod>
     <baznaCijena>249.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>249.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -353,14 +353,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>379.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>379.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>309.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>309.00</cijenaZaJedinicuMjere>
     <barkod>6971669784942</barkod>
     <eanBarkod>6971669784942</eanBarkod>
     <baznaCijena>369.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>379.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -381,14 +381,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>349.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>279.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
     <barkod>6971669784096</barkod>
     <eanBarkod>6971669784096</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -465,14 +465,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>379.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>379.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>309.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>309.00</cijenaZaJedinicuMjere>
     <barkod>6971669784331</barkod>
     <eanBarkod>6971669784331</eanBarkod>
     <baznaCijena>379.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>379.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -493,14 +493,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>399.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>329.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>329.00</cijenaZaJedinicuMjere>
     <barkod>6971669784331</barkod>
     <eanBarkod>6971669784331</eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -521,14 +521,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>449.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>359.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>359.00</cijenaZaJedinicuMjere>
     <barkod>6971669784386</barkod>
     <eanBarkod>6971669784386</eanBarkod>
     <baznaCijena>449.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>449.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -3437,7 +3437,7 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_BLACK-45</sifra>
@@ -3451,7 +3451,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -38257,6 +38257,13 @@
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
+      <varijanta>
+        <sifra>M2026_BROWN-42</sifra>
+        <velicina>42</velicina>
+        <boja>smeda</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
     </varijante>
   </proizvod>
   <proizvod>
@@ -42679,7 +42686,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_BLACKWHT-37</sifra>
@@ -42693,7 +42700,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_BLACKWHT-39</sifra>
@@ -42756,7 +42763,7 @@
         <velicina>37</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_GOLDWHT-38</sifra>
@@ -42770,7 +42777,7 @@
         <velicina>39</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_GOLDWHT-40</sifra>
@@ -43036,7 +43043,7 @@
         <velicina>37</velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_PERLAWHT-38</sifra>
@@ -43183,7 +43190,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110713391</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_SILVERWHT-39</sifra>
@@ -43246,14 +43253,14 @@
         <velicina>37</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_TERAKOTAW-38</sifra>
         <velicina>38</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_TERAKOTAW-39</sifra>
@@ -43267,7 +43274,7 @@
         <velicina>40</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_TERAKOTAW-41</sifra>
@@ -75509,28 +75516,28 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110705198</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-37</sifra>
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110705204</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-38</sifra>
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110705211</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110705228</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-40</sifra>
@@ -75544,14 +75551,14 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110705242</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110705259</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -75586,7 +75593,7 @@
         <velicina>37</velicina>
         <boja>broncana</boja>
         <barkod>1100110715647</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BRONZE-38</sifra>
@@ -75600,21 +75607,21 @@
         <velicina>39</velicina>
         <boja>broncana</boja>
         <barkod>1100110715661</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BRONZE-40</sifra>
         <velicina>40</velicina>
         <boja>broncana</boja>
         <barkod>1100110715678</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BRONZE-41</sifra>
         <velicina>41</velicina>
         <boja>broncana</boja>
         <barkod>1100110715685</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BRONZE-42</sifra>
@@ -75631,9 +75638,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>42.74</maloprodajnaCijena>
+    <maloprodajnaCijena>41.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>42.74</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>41.99</cijenaZaJedinicuMjere>
     <barkod>1100110591340, 1100110591357, 1100110591364, 1100110591371, 1100110591388, 1100110591395, 1100110591401</barkod>
     <eanBarkod>1100110591340, 1100110591357, 1100110591364, 1100110591371, 1100110591388, 1100110591395, 1100110591401</eanBarkod>
     <baznaCijena>44.99</baznaCijena>
@@ -75670,7 +75677,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110591371</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_FLOWER-40</sifra>
@@ -75684,7 +75691,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110591395</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_FLOWER-42</sifra>
@@ -75701,9 +75708,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>38.69</maloprodajnaCijena>
+    <maloprodajnaCijena>37.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>38.69</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>37.99</cijenaZaJedinicuMjere>
     <barkod>1100110705266, 1100110705273, 1100110705280, 1100110705297, 1100110705303, 1100110705310, 1100110705327</barkod>
     <eanBarkod>1100110705266, 1100110705273, 1100110705280, 1100110705297, 1100110705303, 1100110705310, 1100110705327</eanBarkod>
     <baznaCijena>42.99</baznaCijena>
@@ -75771,9 +75778,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <maloprodajnaCijena>42.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>42.99</cijenaZaJedinicuMjere>
     <barkod>1100110715708, 1100110715715, 1100110715722, 1100110715739, 1100110715746, 1100110715753, 1100110715760</barkod>
     <eanBarkod>1100110715708, 1100110715715, 1100110715722, 1100110715739, 1100110715746, 1100110715753, 1100110715760</eanBarkod>
     <baznaCijena>49.99</baznaCijena>
@@ -75810,7 +75817,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110715739</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_312_PLUTASILVER-40</sifra>
@@ -76044,9 +76051,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>48.99</maloprodajnaCijena>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>48.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
     <barkod>1100110680648, 1100110614919, 1100110614926, 1100110614933, 1100110614940, 1100110614957, 1100110614964</barkod>
     <eanBarkod>1100110680648, 1100110614919, 1100110614926, 1100110614933, 1100110614940, 1100110614957, 1100110614964</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76060,7 +76067,7 @@
       <varijanta>
         <sifra>D_316_BLACK-36</sifra>
         <velicina>36</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod>1100110680648</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
@@ -76130,7 +76137,7 @@
       <varijanta>
         <sifra>D_316_BRONZE-36</sifra>
         <velicina>36</velicina>
-        <boja></boja>
+        <boja>broncana</boja>
         <barkod>1100110711854</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -76139,28 +76146,28 @@
         <velicina>37</velicina>
         <boja>broncana</boja>
         <barkod>1100110614858</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_BRONZE-38</sifra>
         <velicina>38</velicina>
         <boja>broncana</boja>
         <barkod>1100110614865</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_BRONZE-39</sifra>
         <velicina>39</velicina>
         <boja>broncana</boja>
         <barkod>1100110614872</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_BRONZE-40</sifra>
         <velicina>40</velicina>
         <boja>broncana</boja>
         <barkod>1100110614889</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_BRONZE-41</sifra>
@@ -76184,9 +76191,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>47.99</maloprodajnaCijena>
+    <maloprodajnaCijena>46.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>47.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>46.99</cijenaZaJedinicuMjere>
     <barkod>1100110680631, 1100110591036, 1100110591043, 1100110591050, 1100110591067, 1100110591074, 1100110591081</barkod>
     <eanBarkod>1100110680631, 1100110591036, 1100110591043, 1100110591050, 1100110591067, 1100110591074, 1100110591081</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76200,7 +76207,7 @@
       <varijanta>
         <sifra>D_316_FLOWER-36</sifra>
         <velicina>36</velicina>
-        <boja></boja>
+        <boja>cvjetna</boja>
         <barkod>1100110680631</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -76254,9 +76261,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>48.99</maloprodajnaCijena>
+    <maloprodajnaCijena>46.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>48.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>46.99</cijenaZaJedinicuMjere>
     <barkod>1100110680624, 1100110614971, 1100110614988, 1100110614995, 1100110615008, 1100110615015, 1100110615022</barkod>
     <eanBarkod>1100110680624, 1100110614971, 1100110614988, 1100110614995, 1100110615008, 1100110615015, 1100110615022</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76293,7 +76300,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110614995</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_SILVER-40</sifra>
@@ -76342,7 +76349,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod>1100110705334</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_WHITE_K-37</sifra>
@@ -76363,7 +76370,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110705365</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_WHITE_K-40</sifra>
@@ -76377,7 +76384,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110705389</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_WHITE_K-42</sifra>
@@ -76394,9 +76401,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>48.99</maloprodajnaCijena>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>48.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
     <barkod>1100110711861, 1100110711878</barkod>
     <eanBarkod>1100110711861, 1100110711878</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76410,49 +76417,49 @@
       <varijanta>
         <sifra>D_317_K_BLACK-36</sifra>
         <velicina>36</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-37</sifra>
         <velicina>37</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod>1100110711861</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-38</sifra>
         <velicina>38</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod>1100110711878</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-39</sifra>
         <velicina>39</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-40</sifra>
         <velicina>40</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-41</sifra>
         <velicina>41</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_317_K_BLACK-42</sifra>
         <velicina>42</velicina>
-        <boja>zuta</boja>
+        <boja>crna]]&gt;&lt;![CDATA[zuta</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
@@ -76464,9 +76471,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>47.69</maloprodajnaCijena>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>47.69</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
     <barkod>1100110705402, 1100110705419, 1100110705426, 1100110705433, 1100110705440, 1100110705457, 1100110705464</barkod>
     <eanBarkod>1100110705402, 1100110705419, 1100110705426, 1100110705433, 1100110705440, 1100110705457, 1100110705464</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76674,9 +76681,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>47.69</maloprodajnaCijena>
+    <maloprodajnaCijena>46.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>47.69</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>46.99</cijenaZaJedinicuMjere>
     <barkod>1100110715548, 1100110715555, 1100110715562, 1100110715609, 1100110715616</barkod>
     <eanBarkod>1100110715548, 1100110715555, 1100110715562, 1100110715609, 1100110715616</eanBarkod>
     <baznaCijena>52.99</baznaCijena>
@@ -76713,14 +76720,14 @@
         <velicina>44</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>U_31_WHITE-45</sifra>
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod>1100110715609</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>U_31_WHITE-46</sifra>
@@ -78855,7 +78862,7 @@
         <velicina>41</velicina>
         <boja>sareno</boja>
         <barkod>1100110533753</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>15158_2WHITE-42</sifra>
@@ -99351,7 +99358,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_LEPTIR-42</sifra>
@@ -115820,34 +115827,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY JIMMY JV83 Pro bežični usisivač</naziv>
-    <sifra>sm-001301</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>219.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
-    <barkod>6946499313709</barkod>
-    <eanBarkod>6946499313709</eanBarkod>
-    <baznaCijena>219.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/jimmy-jv83-pro-bezicni-usisivac-proizvod-12492/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001301</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6946499313709</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>JIMMY JIMMY JV85 bežični usisivač - plavi</naziv>
     <sifra>sm-372191</sifra>
     <marka>JIMMY</marka>
@@ -116232,6 +116211,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-000372</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>JIMMY JV83 Pro bežični usisiva</naziv>
+    <sifra>sm-001301</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>219.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>219.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/jimmy-jv83-pro-bezicni-usisivac-proizvod-12492/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001301</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -139226,14 +139233,14 @@
     <marka></marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>49.99</baznaCijena>
     <datumBazneCijene>2026-10-27</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>49.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija></kategorija>
@@ -161910,7 +161917,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110707550</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_BLACK-40</sifra>
@@ -161980,7 +161987,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110674517</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_PERLA-40</sifra>
@@ -162036,7 +162043,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110679093</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_WHITE-38</sifra>
@@ -162106,21 +162113,21 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110683380</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_BLACK-43</sifra>
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110683397</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_BLACK-44</sifra>
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110683403</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_BLACK-45</sifra>
@@ -162134,7 +162141,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110683427</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_BLACK-47</sifra>
@@ -162323,7 +162330,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110474506</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-42</sifra>
@@ -162358,7 +162365,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110474551</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-47</sifra>
@@ -162540,7 +162547,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>701_M_WHT-42</sifra>
@@ -162575,7 +162582,7 @@
         <velicina>46</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162750,7 +162757,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_WHITE-40</sifra>
@@ -162792,21 +162799,21 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110558756</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-37</sifra>
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110558763</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-38</sifra>
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110558770</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-39</sifra>
@@ -162820,14 +162827,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110558794</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110558800</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-42</sifra>
@@ -162862,7 +162869,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod>1100110559937</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-37</sifra>
@@ -162876,28 +162883,28 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110559951</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-39</sifra>
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110559968</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-40</sifra>
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110559975</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-41</sifra>
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110559982</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-42</sifra>
@@ -162967,7 +162974,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110172754</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_BLACK-42</sifra>
@@ -163037,7 +163044,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658241</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163359,21 +163366,21 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110644541</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110644558</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_BLACK-40</sifra>
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110644565</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_BLACK-41</sifra>
@@ -163429,14 +163436,14 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110644619</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-39</sifra>
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110644626</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-40</sifra>
@@ -163828,7 +163835,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110474322</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_BLACK-42</sifra>
@@ -163842,14 +163849,14 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110474346</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_BLACK-44</sifra>
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110474353</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_BLACK-45</sifra>
@@ -163954,7 +163961,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110482242</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_WHITE-42</sifra>
@@ -164038,7 +164045,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110482334</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_N_BLACK-40</sifra>
@@ -164164,21 +164171,21 @@
         <velicina>39</velicina>
         <boja>pink</boja>
         <barkod>1100110309266</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_PERLA_1-40</sifra>
         <velicina>40</velicina>
         <boja>pink</boja>
         <barkod>1100110309273</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_PERLA_1-41</sifra>
         <velicina>41</velicina>
         <boja>pink</boja>
         <barkod>1100110309280</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_PERLA_1-42</sifra>
@@ -164444,7 +164451,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110474001</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_BLACK-40</sifra>
@@ -164507,7 +164514,7 @@
         <velicina>38</velicina>
         <boja>pink</boja>
         <barkod>1100110309112</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_PERLA-39</sifra>
@@ -165067,28 +165074,28 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110483928</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110483935</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-40</sifra>
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110483942</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110483959</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-42</sifra>
@@ -165193,7 +165200,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-37</sifra>
@@ -165221,7 +165228,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-41</sifra>
@@ -165235,7 +165242,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165396,7 +165403,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110529534</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>900_1WHITE-41</sifra>
@@ -165410,7 +165417,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110529558</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165445,7 +165452,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110707628</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-38</sifra>
@@ -165466,7 +165473,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110707659</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-41</sifra>
@@ -165564,7 +165571,7 @@
         <velicina>36</velicina>
         <boja>crvena</boja>
         <barkod>1100110474865</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_RED-37</sifra>
@@ -165648,7 +165655,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110708991</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_WHITE-40</sifra>
@@ -165830,7 +165837,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110658517</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_WHITE-39</sifra>
@@ -165907,7 +165914,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>913_WHITE-41</sifra>
@@ -165949,7 +165956,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110495600</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_BLACK-37</sifra>
@@ -165991,7 +165998,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110708441</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166110,7 +166117,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110475237</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-38</sifra>
@@ -166138,7 +166145,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110475275</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-42</sifra>
@@ -167321,7 +167328,7 @@
         <velicina>35</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_N_PERLA-36</sifra>
@@ -167342,7 +167349,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_N_PERLA-39</sifra>
@@ -167356,7 +167363,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_N_PERLA-41</sifra>
@@ -167370,7 +167377,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167664,7 +167671,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110508102</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167699,7 +167706,7 @@
         <velicina>37</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490032</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5001_PERLA-38</sifra>
@@ -167713,21 +167720,21 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490056</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5001_PERLA-40</sifra>
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490063</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5001_PERLA-41</sifra>
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490070</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167972,7 +167979,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110659088</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_PERLA-41</sifra>
@@ -168889,7 +168896,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110025722</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41blk-41</sifra>
@@ -168952,7 +168959,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110025647</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-40</sifra>
@@ -185787,7 +185794,7 @@
         <velicina>41</velicina>
         <boja>bez</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NPF352_A24-42</sifra>
@@ -223503,7 +223510,7 @@
         <velicina>31</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP1372025_BLUE-32</sifra>
@@ -226849,7 +226856,7 @@
         <velicina>40</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BORDO-41</sifra>
@@ -245627,6 +245634,34 @@
     <varijante>
       <varijanta>
         <sifra>WLFP1792025_BORDO</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PAPUČE WALKX</naziv>
+    <sifra>3502016_NAVY</sifra>
+    <marka>WALKX</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>10.49</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>10.49</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>10.49</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>10.49</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Dječje - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/papuce-walkx-proizvod-8857/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3502016_NAVY</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -277627,7 +277662,7 @@
         <velicina>48</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292159,7 +292194,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538796</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-43</sifra>
@@ -292187,7 +292222,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110538833</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-47</sifra>
@@ -292257,7 +292292,7 @@
         <velicina>46</velicina>
         <boja>plava</boja>
         <barkod>1100110538970</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLUE-47</sifra>
@@ -292390,7 +292425,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538406</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1BLACK-42</sifra>
@@ -292425,7 +292460,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110538420</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1WHITE-38</sifra>
@@ -292509,7 +292544,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110538277</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1BLACK-41</sifra>
@@ -294420,7 +294455,7 @@
         <velicina>49</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -297038,7 +297073,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-37</sifra>
@@ -372462,6 +372497,34 @@
   </proizvod>
   <proizvod>
     <naziv>TRAKA ZA TRČANJE</naziv>
+    <sifra>6500944BC</sifra>
+    <marka></marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>599.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>599.00</cijenaZaJedinicuMjere>
+    <barkod>1100110383228</barkod>
+    <eanBarkod>1100110383228</eanBarkod>
+    <baznaCijena>899.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>889.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
+    <poveznica>https://woolf.hr/traka-za-trcanje-proizvod-7195/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>6500944BC-XY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>1100110383228</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>TRAKA ZA TRČANJE</naziv>
     <sifra>6500944BB</sifra>
     <marka></marka>
     <netoKolicina></netoKolicina>
@@ -372849,34 +372912,6 @@
         <boja></boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>TRAKA ZA TRČANJE NOSIVOST DO 130 KG</naziv>
-    <sifra>6500944BC</sifra>
-    <marka></marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>649.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>649.00</cijenaZaJedinicuMjere>
-    <barkod>1100110383228</barkod>
-    <eanBarkod>1100110383228</eanBarkod>
-    <baznaCijena>899.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>889.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
-    <poveznica>https://woolf.hr/traka-za-trcanje-proizvod-7195/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>6500944BC-XY</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>1100110383228</barkod>
-        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -384615,90 +384650,6 @@
         <velicina>29</velicina>
         <boja>siva</boja>
         <barkod>1100110482778</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>WALKX PAPUČE WALKX</naziv>
-    <sifra>3502016_NAVY</sifra>
-    <marka>WALKX</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>10.49</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>10.49</cijenaZaJedinicuMjere>
-    <barkod>1100110482891, 1100110482907, 1100110482914, 1100110482921, 1100110482938, 1100110482945, 1100110482952, 1100110690135, 1100110690142</barkod>
-    <eanBarkod>1100110482891, 1100110482907, 1100110482914, 1100110482921, 1100110482938, 1100110482945, 1100110482952, 1100110690135, 1100110690142</eanBarkod>
-    <baznaCijena>10.49</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>10.49</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Dječje - Obuća - Papuče</kategorija>
-    <poveznica>https://woolf.hr/papuce-walkx-proizvod-8857/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>3502016_NAVY-21</sifra>
-        <velicina>21</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482891</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-22</sifra>
-        <velicina>22</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482907</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-23</sifra>
-        <velicina>23</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482914</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-24</sifra>
-        <velicina>24</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482921</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-25</sifra>
-        <velicina>25</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482938</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-26</sifra>
-        <velicina>26</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482945</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-27</sifra>
-        <velicina>27</velicina>
-        <boja>plava</boja>
-        <barkod>1100110482952</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-28</sifra>
-        <velicina>28</velicina>
-        <boja></boja>
-        <barkod>1100110690135</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>3502016_NAVY-29</sifra>
-        <velicina>29</velicina>
-        <boja></boja>
-        <barkod>1100110690142</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
