@@ -17,10 +17,16 @@ on:
       - "scripts/sync.mjs"
       - "scripts/check.mjs"
       - ".github/workflows/sync-and-deploy.yml"
-  # Zadnja rezerva: GitHub zakazana pokretanja kasne i po nekoliko sati, zato glavni
-  # okidač radi s cPanela. Ako je današnji cjenik već objavljen, ovo se preskače.
+  # Rezerva: GitHub zakazana pokretanja kasne i po nekoliko sati, zato glavni okidač radi
+  # s cPanela. Šest termina (UTC) umjesto jednog, da barem jedan stigne ujutro kad cPanel
+  # ne dobije vezu prema GitHubu. Ako je današnji cjenik već objavljen, pokretanje se preskače.
   schedule:
     - cron: "40 5 * * *"
+    - cron: "20 6 * * *"
+    - cron: "10 7 * * *"
+    - cron: "50 7 * * *"
+    - cron: "30 8 * * *"
+    - cron: "10 9 * * *"
 
 permissions:
   contents: write
