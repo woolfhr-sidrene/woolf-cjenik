@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-03T05:32:07.853Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-04T06:18:13.238Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>80</brojPohrane>
-    <datumCjenika>03. 12. 2026.</datumCjenika>
+    <brojPohrane>81</brojPohrane>
+    <datumCjenika>04. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -38626,7 +38626,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_WHITE-38</sifra>
@@ -43197,7 +43197,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_SILVERWHT-40</sifra>
@@ -43274,7 +43274,7 @@
         <velicina>40</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_TERAKOTAW-41</sifra>
@@ -73031,7 +73031,7 @@
         <velicina>37</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>W2193GW_ROYAL-38</sifra>
@@ -78862,7 +78862,7 @@
         <velicina>41</velicina>
         <boja>sareno</boja>
         <barkod>1100110533753</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>15158_2WHITE-42</sifra>
@@ -115211,6 +115211,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>JIMMY F8 Nano Ultrasonic sušilo za kosu</naziv>
+    <sifra>sm-001039</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>199.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>199.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>199.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>199.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Osobna njega</kategorija>
+    <poveznica>https://woolf.hr/jimmy-f8-nano-ultrasonic-susilo-za-kosu-proizvod-12577/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001039</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>Jimmy HW9 bežični usisivač za suho i mokro čišćenje</naziv>
     <sifra>sm-001209</sifra>
     <marka>JIMMY</marka>
@@ -115440,14 +115468,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>149.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
     <barkod>6946499311330</barkod>
     <eanBarkod>6946499311330</eanBarkod>
     <baznaCijena>149.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115575,34 +115603,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY JIMMY F8 Nano Ultrasonic sušilo za kosu</naziv>
-    <sifra>sm-001039</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>199.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>199.00</cijenaZaJedinicuMjere>
-    <barkod>6946499311408</barkod>
-    <eanBarkod>6946499311408</eanBarkod>
-    <baznaCijena>199.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>199.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Osobna njega</kategorija>
-    <poveznica>https://woolf.hr/jimmy-f8-nano-ultrasonic-susilo-za-kosu-proizvod-12577/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001039</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6946499311408</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>JIMMY JIMMY H8 Flex - bežični usisivač</naziv>
     <sifra>sm-001081</sifra>
     <marka>JIMMY</marka>
@@ -115664,14 +115664,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>369.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>369.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>249.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
     <barkod>6946499309924</barkod>
     <eanBarkod>6946499309924</eanBarkod>
     <baznaCijena>369.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>369.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115692,14 +115692,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>349.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>259.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>259.00</cijenaZaJedinicuMjere>
     <barkod>6946499312177</barkod>
     <eanBarkod>6946499312177</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115720,14 +115720,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>449.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>329.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>329.00</cijenaZaJedinicuMjere>
     <barkod>6946499314911</barkod>
     <eanBarkod>6946499314911</eanBarkod>
     <baznaCijena>449.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>449.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115804,14 +115804,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>89.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>89.00</cijenaZaJedinicuMjere>
     <barkod>6946499308446</barkod>
     <eanBarkod>6946499308446</eanBarkod>
     <baznaCijena>119.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>119.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115860,14 +115860,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>289.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>289.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>199.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>199.00</cijenaZaJedinicuMjere>
     <barkod>6946499308903</barkod>
     <eanBarkod>6946499308903</eanBarkod>
     <baznaCijena>289.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>289.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115916,14 +115916,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>399.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>299.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>299.00</cijenaZaJedinicuMjere>
     <barkod>6946499317219</barkod>
     <eanBarkod>6946499317219</eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Kućna pomagala</kategorija>
@@ -115972,14 +115972,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>349.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>279.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
     <barkod>6946499318766</barkod>
     <eanBarkod>6946499318766</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-10-07</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Pročišćivači i ventilatori</kategorija>
@@ -116056,14 +116056,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>599.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>599.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>399.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
     <barkod>6946499316496</barkod>
     <eanBarkod>6946499316496</eanBarkod>
     <baznaCijena>599.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>599.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -162238,6 +162238,146 @@
   </proizvod>
   <proizvod>
     <naziv>LEON ANATOMSKE KLOMPE</naziv>
+    <sifra>500_BLACK</sifra>
+    <marka>LEON</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>51.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>51.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>51.99</baznaCijena>
+    <datumBazneCijene>2026-12-03</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>51.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13035/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>500_BLACK-36</sifra>
+        <velicina>36</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-37</sifra>
+        <velicina>37</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-38</sifra>
+        <velicina>38</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-39</sifra>
+        <velicina>39</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-40</sifra>
+        <velicina>40</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-41</sifra>
+        <velicina>41</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_BLACK-42</sifra>
+        <velicina>42</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>LEON ANATOMSKE KLOMPE</naziv>
+    <sifra>500_PERLA</sifra>
+    <marka>LEON</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>51.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>51.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>51.99</baznaCijena>
+    <datumBazneCijene>2026-12-03</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>51.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13036/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>500_PERLA-36</sifra>
+        <velicina>36</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-37</sifra>
+        <velicina>37</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-38</sifra>
+        <velicina>38</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-39</sifra>
+        <velicina>39</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-40</sifra>
+        <velicina>40</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-41</sifra>
+        <velicina>41</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>500_PERLA-42</sifra>
+        <velicina>42</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>LEON ANATOMSKE KLOMPE</naziv>
     <sifra>500_WHITE</sifra>
     <marka>LEON</marka>
     <netoKolicina></netoKolicina>
@@ -162288,21 +162428,21 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>500_WHITE-41</sifra>
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>500_WHITE-42</sifra>
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162624,14 +162764,14 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_BLACK-40</sifra>
@@ -163037,7 +163177,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658234</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_N_PERLA-41</sifra>
@@ -163457,7 +163597,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110644640</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-42</sifra>
@@ -163807,7 +163947,7 @@
         <velicina>42</velicina>
         <boja>zelena</boja>
         <barkod>1100110710239</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165214,7 +165354,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-39</sifra>
@@ -165536,7 +165676,7 @@
         <velicina>40</velicina>
         <boja>plava</boja>
         <barkod>1100110474841</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLUE-41</sifra>
@@ -166873,7 +167013,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110709028</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_BLACK_L-37</sifra>
@@ -169225,7 +169365,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645586</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-39</sifra>
@@ -178241,7 +178381,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110666093</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -223972,7 +224112,7 @@
         <velicina>39-40</velicina>
         <boja>crna</boja>
         <barkod>1100110716392</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5971MED-41/42</sifra>
@@ -251271,6 +251411,34 @@
   </proizvod>
   <proizvod>
     <naziv>PLANINARSKI ULOŠCI</naziv>
+    <sifra>WLFP107_RED</sifra>
+    <marka>WOOLF</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>3.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>3.99</cijenaZaJedinicuMjere>
+    <barkod>1100110670625</barkod>
+    <eanBarkod>1100110670625</eanBarkod>
+    <baznaCijena>3.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>3.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Ulošci za cipele</kategorija>
+    <poveznica>https://woolf.hr/planinarski-ulosci-proizvod-11939/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP107_RED</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>1100110670625</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PLANINARSKI ULOŠCI</naziv>
     <sifra>WLFP107_1GREY</sifra>
     <marka>WOOLF</marka>
     <netoKolicina></netoKolicina>
@@ -251290,6 +251458,34 @@
     <varijante>
       <varijanta>
         <sifra>WLFP107_1GREY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PLANINARSKI ULOŠCI</naziv>
+    <sifra>WLFP107_1BORDO</sifra>
+    <marka>WOOLF</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>3.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>3.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>3.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>3.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Ulošci za cipele</kategorija>
+    <poveznica>https://woolf.hr/planinarski-ulosci-proizvod-11937/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP107_1BORDO</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -292187,7 +292383,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538789</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-42</sifra>
@@ -292222,14 +292418,14 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110538833</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-47</sifra>
         <velicina>47</velicina>
         <boja>crna</boja>
         <barkod>1100110716231</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292397,7 +292593,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110538369</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1BLACK-38</sifra>
@@ -292418,14 +292614,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110538390</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538406</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1BLACK-42</sifra>
@@ -292467,14 +292663,14 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110538437</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1WHITE-39</sifra>
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110538444</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1WHITE-40</sifra>
@@ -292544,7 +292740,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110538277</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1BLACK-41</sifra>
@@ -292558,7 +292754,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538291</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292684,7 +292880,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110538215</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1WHITE-41</sifra>
@@ -292698,7 +292894,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110538239</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292733,21 +292929,21 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110538055</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-38</sifra>
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110538062</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110538079</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-40</sifra>
@@ -292824,7 +293020,7 @@
         <velicina>40</velicina>
         <boja>plava</boja>
         <barkod>1100110538017</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_NAVY-41</sifra>
@@ -292873,7 +293069,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110538123</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_WHITE-38</sifra>
@@ -292887,7 +293083,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110538147</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_WHITE-40</sifra>
@@ -292950,7 +293146,7 @@
         <velicina>43</velicina>
         <boja>plava</boja>
         <barkod>1100110477057</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1772_BLUE-44</sifra>
@@ -293223,7 +293419,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110546210</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -293335,7 +293531,7 @@
         <velicina>40</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110546135</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4367_FLOWER_BLK-41</sifra>
@@ -293461,7 +293657,7 @@
         <velicina>39</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110538628</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4372_1FLOWER-40</sifra>
@@ -294917,7 +295113,7 @@
         <velicina>49</velicina>
         <boja>smeda</boja>
         <barkod>1100110717009</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -297017,7 +297213,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>113_WHITE-38</sifra>
@@ -297038,14 +297234,14 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>113_WHITE-41</sifra>
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -297073,7 +297269,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-37</sifra>
@@ -297101,14 +297297,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -387856,118 +388052,6 @@
         <velicina>35</velicina>
         <boja>ljubicasta</boja>
         <barkod>1100110067906</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>WOOLF PLANINARSKI ULOŠCI</naziv>
-    <sifra>WLFP107_1BORDO</sifra>
-    <marka>WOOLF</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>3.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>3.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>3.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>3.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Ulošci za cipele</kategorija>
-    <poveznica>https://woolf.hr/planinarski-ulosci-proizvod-11937/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP107_1BORDO-36/37</sifra>
-        <velicina>36-37</velicina>
-        <boja>bordo</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_1BORDO-38/39</sifra>
-        <velicina>38-39</velicina>
-        <boja>bordo</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_1BORDO-40/41</sifra>
-        <velicina>40-41</velicina>
-        <boja>bordo</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_1BORDO-42/43</sifra>
-        <velicina>42-43</velicina>
-        <boja>bordo</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_1BORDO-44/45</sifra>
-        <velicina>44-45</velicina>
-        <boja>bordo</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>WOOLF PLANINARSKI ULOŠCI</naziv>
-    <sifra>WLFP107_RED</sifra>
-    <marka>WOOLF</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>3.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>3.99</cijenaZaJedinicuMjere>
-    <barkod>1100110670571, 1100110670588, 1100110670595, 1100110670601, 1100110670618</barkod>
-    <eanBarkod>1100110670571, 1100110670588, 1100110670595, 1100110670601, 1100110670618</eanBarkod>
-    <baznaCijena>3.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>3.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Ulošci za cipele</kategorija>
-    <poveznica>https://woolf.hr/planinarski-ulosci-proizvod-11939/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP107_RED-36/37</sifra>
-        <velicina>36-37</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110670571</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_RED-38/39</sifra>
-        <velicina>38-39</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110670588</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_RED-40/41</sifra>
-        <velicina>40-41</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110670595</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_RED-42/43</sifra>
-        <velicina>42-43</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110670601</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP107_RED-44/45</sifra>
-        <velicina>44-45</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110670618</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
