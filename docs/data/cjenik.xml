@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-04T06:18:13.238Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-05T06:05:42.735Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>81</brojPohrane>
-    <datumCjenika>04. 12. 2026.</datumCjenika>
+    <brojPohrane>82</brojPohrane>
+    <datumCjenika>05. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -46536,7 +46536,7 @@
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_WHITE-46</sifra>
@@ -51436,7 +51436,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110712394</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>S11908_WHITE-39</sifra>
@@ -66709,6 +66709,34 @@
   </proizvod>
   <proizvod>
     <naziv>ČETKA LAŠTILICA</naziv>
+    <sifra>3011_BLACK</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>4.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>4.99</cijenaZaJedinicuMjere>
+    <barkod>1100110596529</barkod>
+    <eanBarkod>1100110596529</eanBarkod>
+    <baznaCijena>4.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>4.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Četke za cipele</kategorija>
+    <poveznica>https://woolf.hr/cetka-lastilica-proizvod-10771/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3011_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>1100110596529</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>ČETKA LAŠTILICA</naziv>
     <sifra>6309220</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -66899,6 +66927,34 @@
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>ČETKA ZA NUBUK I TEKSTIL</naziv>
+    <sifra>3115_MIX</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>4.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>4.99</cijenaZaJedinicuMjere>
+    <barkod>1100110635747</barkod>
+    <eanBarkod>1100110635747</eanBarkod>
+    <baznaCijena>4.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>4.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Četke za cipele</kategorija>
+    <poveznica>https://woolf.hr/cetka-za-nubuk-i-tekstil-proizvod-11399/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3115_MIX</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>1100110635747</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -162505,14 +162561,14 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110474551</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-47</sifra>
         <velicina>47</velicina>
         <boja>crna</boja>
         <barkod>1100110652980</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-48</sifra>
@@ -162890,7 +162946,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_WHITE-39</sifra>
@@ -164192,7 +164248,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110482341</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_N_BLACK-41</sifra>
@@ -166341,7 +166397,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>951_WHITE-40</sifra>
@@ -169295,7 +169351,7 @@
         <velicina>38</velicina>
         <boja>pink</boja>
         <barkod>1100110645517</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-39</sifra>
@@ -169421,7 +169477,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110473738</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-42</sifra>
@@ -224222,34 +224278,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>NW ČETKA LAŠTILICA</naziv>
-    <sifra>3011_BLACK</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>4.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>4.99</cijenaZaJedinicuMjere>
-    <barkod>1100110596529</barkod>
-    <eanBarkod>1100110596529</eanBarkod>
-    <baznaCijena>4.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>4.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Četke za cipele</kategorija>
-    <poveznica>https://woolf.hr/cetka-lastilica-proizvod-10771/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>3011_BLACK-XY</sifra>
-        <velicina></velicina>
-        <boja>crna</boja>
-        <barkod>1100110596529</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>NW ČETKA MAZALICA</naziv>
     <sifra>3012_BEIGE</sifra>
     <marka>NW</marka>
@@ -224273,34 +224301,6 @@
         <velicina></velicina>
         <boja>bez</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW ČETKA ZA NUBUK I TEKSTIL</naziv>
-    <sifra>3115_MIX</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>4.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>4.99</cijenaZaJedinicuMjere>
-    <barkod>1100110635747</barkod>
-    <eanBarkod>1100110635747</eanBarkod>
-    <baznaCijena>4.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>4.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Četke za cipele</kategorija>
-    <poveznica>https://woolf.hr/cetka-za-nubuk-i-tekstil-proizvod-11399/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>3115_MIX-XY</sifra>
-        <velicina></velicina>
-        <boja>mix</boja>
-        <barkod>1100110635747</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -233938,7 +233938,7 @@
     <datumBazneCijene>2026-09-10</datumBazneCijene>
     <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>199.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Powertower</kategorija>
     <poveznica>https://woolf.hr/power-tower-proizvod-12103/</poveznica>
     <varijante>
@@ -233947,7 +233947,7 @@
         <velicina></velicina>
         <boja>crna</boja>
         <barkod>1100110680662</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292663,7 +292663,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110538437</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1WHITE-39</sifra>
@@ -292894,7 +292894,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110538239</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -308322,7 +308322,7 @@
         <velicina>m</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>CA65024201-S</sifra>
