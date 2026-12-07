@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-06T06:06:20.088Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-07T06:05:33.858Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>83</brojPohrane>
-    <datumCjenika>06. 12. 2026.</datumCjenika>
+    <brojPohrane>84</brojPohrane>
+    <datumCjenika>07. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -38633,7 +38633,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_WHITE-39</sifra>
@@ -42770,7 +42770,7 @@
         <velicina>38</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_GOLDWHT-39</sifra>
@@ -51331,7 +51331,7 @@
         <velicina>46</velicina>
         <boja>plava</boja>
         <barkod>1100110712639</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -116914,7 +116914,7 @@
         <velicina>43</velicina>
         <boja>smeda</boja>
         <barkod>1100110620576</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WL587_BROWN-44</sifra>
@@ -149309,6 +149309,34 @@
   </proizvod>
   <proizvod>
     <naziv>KUĆNE PAPUČE</naziv>
+    <sifra>0321_BLUE</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>10.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>10.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/kucne-papuce-proizvod-12134/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>0321_BLUE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KUĆNE PAPUČE</naziv>
     <sifra>0319_BLUE</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -157793,6 +157821,34 @@
   </proizvod>
   <proizvod>
     <naziv>KUĆNE PAPUČE</naziv>
+    <sifra>2617_RED</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>5.09</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>5.09</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>5.09</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>5.09</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/kucne-papuce-proizvod-5474/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>2617_RED</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KUĆNE PAPUČE</naziv>
     <sifra>2616_BLUE</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -163044,7 +163100,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110559944</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-38</sifra>
@@ -164157,7 +164213,7 @@
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod>1100110482280</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_WHITE-46</sifra>
@@ -170079,7 +170135,7 @@
         <velicina>41</velicina>
         <boja>sareno</boja>
         <barkod>1100110583666</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>154412_WHITE-42</sifra>
@@ -174805,104 +174861,6 @@
         <boja>bez</boja>
         <barkod>1100110703200</barkod>
         <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>LOTTO TENISICE AKIMOTO OC</naziv>
-    <sifra>2400571U_BLACK</sifra>
-    <marka>LOTTO</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>39.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
-    <barkod>1100110631800, 1100110631817, 1100110631824, 1100110631831, 1100110631848, 1100110631855, 1100110631862, 1100110631879, 1100110631886, 1100110631893, 1100110631909</barkod>
-    <eanBarkod>1100110631800, 1100110631817, 1100110631824, 1100110631831, 1100110631848, 1100110631855, 1100110631862, 1100110631879, 1100110631886, 1100110631893, 1100110631909</eanBarkod>
-    <baznaCijena>59.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>59.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-akimoto-oc-proizvod-11337/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>2400571U_BLACK-36</sifra>
-        <velicina>36</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631800</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-37</sifra>
-        <velicina>37</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631817</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-38</sifra>
-        <velicina>38</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631824</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-39</sifra>
-        <velicina>39</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631831</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-40</sifra>
-        <velicina>40</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631848</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-41</sifra>
-        <velicina>41</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631855</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-42</sifra>
-        <velicina>42</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631862</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-43</sifra>
-        <velicina>43</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631879</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-44</sifra>
-        <velicina>44</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631886</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-45</sifra>
-        <velicina>45</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631893</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400571U_BLACK-46</sifra>
-        <velicina>46</velicina>
-        <boja>crna</boja>
-        <barkod>1100110631909</barkod>
-        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -209964,6 +209922,34 @@
   </proizvod>
   <proizvod>
     <naziv>NEPROPUSNE BUCE</naziv>
+    <sifra>WLFP752025_BEIGE</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>29.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>29.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Dječje - Obuća - Buce</kategorija>
+    <poveznica>https://woolf.hr/nepropusne-buce-proizvod-12308/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP752025_BEIGE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NEPROPUSNE BUCE</naziv>
     <sifra>3501668_PINK</sifra>
     <marka>WOOLF</marka>
     <netoKolicina></netoKolicina>
@@ -224084,7 +224070,7 @@
         <velicina>40-42</velicina>
         <boja>siva</boja>
         <barkod>1100110197153</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1112_SIVA-43 44</sifra>
@@ -226947,7 +226933,7 @@
         <velicina>37</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BORDO-38</sifra>
@@ -226976,76 +226962,6 @@
         <boja>bordo</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW KUĆNE PAPUČE</naziv>
-    <sifra>0321_BLUE</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>10.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
-    <barkod>1100110682666, 1100110682673, 1100110682680, 1100110682697, 1100110682703, 1100110682710, 1100110682727</barkod>
-    <eanBarkod>1100110682666, 1100110682673, 1100110682680, 1100110682697, 1100110682703, 1100110682710, 1100110682727</eanBarkod>
-    <baznaCijena>10.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Papuče</kategorija>
-    <poveznica>https://woolf.hr/kucne-papuce-proizvod-12134/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>0321_BLUE-40</sifra>
-        <velicina>40</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682666</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-41</sifra>
-        <velicina>41</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682673</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-42</sifra>
-        <velicina>42</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682680</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-43</sifra>
-        <velicina>43</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682697</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-44</sifra>
-        <velicina>44</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682703</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-45</sifra>
-        <velicina>45</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682710</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>0321_BLUE-46</sifra>
-        <velicina>46</velicina>
-        <boja>plava</boja>
-        <barkod>1100110682727</barkod>
-        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -227724,48 +227640,6 @@
         <velicina>40</velicina>
         <boja>bijela]]&gt;&lt;![CDATA[plava]]&gt;&lt;![CDATA[cvjetna</boja>
         <barkod>1100110280749</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW KUĆNE PAPUČE</naziv>
-    <sifra>2617_RED</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>5.09</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>5.09</cijenaZaJedinicuMjere>
-    <barkod>1100110280923, 1100110280930, 1100110280947</barkod>
-    <eanBarkod>1100110280923, 1100110280930, 1100110280947</eanBarkod>
-    <baznaCijena>5.09</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>5.09</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Papuče</kategorija>
-    <poveznica>https://woolf.hr/kucne-papuce-proizvod-5474/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>2617_RED-36/37</sifra>
-        <velicina>36-37</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110280923</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2617_RED-38/39</sifra>
-        <velicina>38-39</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110280930</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2617_RED-40/41</sifra>
-        <velicina>40-41</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110280947</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -231594,76 +231468,6 @@
   </proizvod>
   <proizvod>
     <naziv>NW NEPROPUSNE BUCE</naziv>
-    <sifra>WLFP752025_BEIGE</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>19.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>29.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>29.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Dječje - Obuća - Buce</kategorija>
-    <poveznica>https://woolf.hr/nepropusne-buce-proizvod-12308/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-30</sifra>
-        <velicina>30</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-31</sifra>
-        <velicina>31</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-32</sifra>
-        <velicina>32</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-33</sifra>
-        <velicina>33</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-34</sifra>
-        <velicina>34</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-35</sifra>
-        <velicina>35</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP752025_BEIGE-36</sifra>
-        <velicina>36</velicina>
-        <boja>bez</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW NEPROPUSNE BUCE</naziv>
     <sifra>WLFP752025_BLACK</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -232323,7 +232127,7 @@
         <velicina>39-42</velicina>
         <boja>bijela</boja>
         <barkod>1100110704283</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5971MZ_WHITE-39/43</sifra>
@@ -237335,69 +237139,6 @@
         <velicina>46</velicina>
         <boja></boja>
         <barkod>1100110697967</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW TENISICE</naziv>
-    <sifra>WLFP122025_BLUE</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>19.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
-    <barkod>1100110668240, 1100110668257, 1100110668264, 1100110668271, 1100110668288, 1100110668295</barkod>
-    <eanBarkod>1100110668240, 1100110668257, 1100110668264, 1100110668271, 1100110668288, 1100110668295</eanBarkod>
-    <baznaCijena>24.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>24.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-za-golf-proizvod-11892/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-41</sifra>
-        <velicina>41</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668240</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-42</sifra>
-        <velicina>42</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668257</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-43</sifra>
-        <velicina>43</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668264</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-44</sifra>
-        <velicina>44</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668271</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-45</sifra>
-        <velicina>45</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668288</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP122025_BLUE-46</sifra>
-        <velicina>46</velicina>
-        <boja>plava</boja>
-        <barkod>1100110668295</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -277424,7 +277165,7 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110713803</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>A67_BLACKW-44</sifra>
@@ -292404,7 +292145,7 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110538819</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-45</sifra>
@@ -292957,7 +292698,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538093</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-42</sifra>
@@ -293097,7 +292838,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110538161</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_WHITE-42</sifra>
@@ -294840,7 +294581,7 @@
         <velicina>39</velicina>
         <boja>bordo</boja>
         <barkod>1100110606655</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0032201_BORDO-40</sifra>
@@ -297290,7 +297031,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-40</sifra>
@@ -297304,7 +297045,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -312561,6 +312302,34 @@
     <varijante>
       <varijanta>
         <sifra>WLFP112025_WHITE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>TENISICE</naziv>
+    <sifra>WLFP122025_BLUE</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>24.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>24.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-za-golf-proizvod-11892/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP122025_BLUE</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -340561,6 +340330,34 @@
     <varijante>
       <varijanta>
         <sifra>2400890U_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>TENISICE AKIMOTO OC</naziv>
+    <sifra>2400571U_BLACK</sifra>
+    <marka>LOTTO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>59.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>59.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-akimoto-oc-proizvod-11337/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>2400571U_BLACK</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
