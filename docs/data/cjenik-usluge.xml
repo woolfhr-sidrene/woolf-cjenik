@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="USLUGE" datumVrijeme="2026-12-09T23:35:38.595Z" valuta="EUR">
+<cjenik vrsta="USLUGE" datumVrijeme="2026-12-10T07:50:39.248Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,7 +8,7 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>USLUGE</vrstaCjenika>
-    <brojPohrane>87</brojPohrane>
+    <brojPohrane>88</brojPohrane>
     <datumCjenika>10. 12. 2026.</datumCjenika>
   </zaglavlje>
   <usluga>
@@ -89,6 +89,14 @@
     <posebanOblikProdaje>NE</posebanOblikProdaje>
     <baznaCijena>3.00</baznaCijena>
     <datumBazneCijene>2026-11-26</datumBazneCijene>
+    <napomena>Besplatno za narudžbe iznad 100.000,00 €</napomena>
+  </usluga>
+  <usluga>
+    <naziv>Usluga zamjene artikla (Zamjena – GLS)</naziv>
+    <maloprodajnaCijena>5.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <baznaCijena>5.99</baznaCijena>
+    <datumBazneCijene>2026-12-10</datumBazneCijene>
     <napomena>Besplatno za narudžbe iznad 100.000,00 €</napomena>
   </usluga>
 </cjenik>

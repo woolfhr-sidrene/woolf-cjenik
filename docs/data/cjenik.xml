@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-09T23:35:38.595Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-10T07:50:39.248Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,7 +8,7 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>87</brojPohrane>
+    <brojPohrane>88</brojPohrane>
     <datumCjenika>10. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
@@ -3423,7 +3423,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_BLACK-43</sifra>
@@ -3500,7 +3500,7 @@
         <velicina>39</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_FLOWER-40</sifra>
@@ -3514,7 +3514,7 @@
         <velicina>41</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_FLOWER-42</sifra>
@@ -3577,7 +3577,7 @@
         <velicina>39</velicina>
         <boja>novine</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_NEWS-40</sifra>
@@ -3598,7 +3598,7 @@
         <velicina>42</velicina>
         <boja>novine</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_NEWS-43</sifra>
@@ -3661,7 +3661,7 @@
         <velicina>40</velicina>
         <boja>crvena</boja>
         <barkod>1100110701060</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_RED-41</sifra>
@@ -3738,7 +3738,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_WHITE-41</sifra>
@@ -7389,6 +7389,34 @@
     <varijante>
       <varijanta>
         <sifra>D_314_PERLA</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>ANATOMSKE KLOMPE</naziv>
+    <sifra>203399_GREY</sifra>
+    <marka>CLASS LIFE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>24.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-10584/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>203399_GREY</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -43323,7 +43351,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-38</sifra>
@@ -46443,35 +46471,35 @@
       <varijanta>
         <sifra>PC_5002_BLACK-42</sifra>
         <velicina>42</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_BLACK-43</sifra>
         <velicina>43</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_BLACK-44</sifra>
         <velicina>44</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_BLACK-45</sifra>
         <velicina>45</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_BLACK-46</sifra>
         <velicina>46</velicina>
-        <boja></boja>
+        <boja>crna</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -46536,7 +46564,7 @@
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PC_5002_WHITE-46</sifra>
@@ -53487,7 +53515,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110629500</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>CHF241M100_01-43</sifra>
@@ -60732,7 +60760,7 @@
         <velicina>39</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2033_FLOWER-40</sifra>
@@ -60753,69 +60781,6 @@
         <velicina>42</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>CLASS LIFE ANATOMSKE KLOMPE</naziv>
-    <sifra>203399_GREY</sifra>
-    <marka>CLASS LIFE</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
-    <barkod>1100110583567, 1100110583574, 1100110583581, 1100110583598, 1100110583604, 1100110583611</barkod>
-    <eanBarkod>1100110583567, 1100110583574, 1100110583581, 1100110583598, 1100110583604, 1100110583611</eanBarkod>
-    <baznaCijena>24.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-10584/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>203399_GREY-37</sifra>
-        <velicina>37</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583567</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>203399_GREY-38</sifra>
-        <velicina>38</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583574</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>203399_GREY-39</sifra>
-        <velicina>39</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583581</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>203399_GREY-40</sifra>
-        <velicina>40</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583598</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>203399_GREY-41</sifra>
-        <velicina>41</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583604</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>203399_GREY-42</sifra>
-        <velicina>42</velicina>
-        <boja>sareno</boja>
-        <barkod>1100110583611</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -68004,62 +67969,6 @@
   </proizvod>
   <proizvod>
     <naziv>DEKA S IGRAČKOM</naziv>
-    <sifra>WLFP0447_GREY</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>9.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>19.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
-    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11066/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP0447_GREY</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>DEKA S IGRAČKOM</naziv>
-    <sifra>WLFP0447_BROWN</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>9.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>19.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
-    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11065/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP0447_BROWN</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>DEKA S IGRAČKOM</naziv>
     <sifra>WLFP0447_PURPLE</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -71736,7 +71645,7 @@
         <velicina>38</velicina>
         <boja>siva</boja>
         <barkod>1100110667168</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_1GREY-39</sifra>
@@ -100399,34 +100308,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>Hollyland Hollyland Lark M2 Mobile USB-C (Duo) - bežični mikrofon</naziv>
-    <sifra>sm-001430</sifra>
-    <marka>Hollyland</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
-    <barkod>6976068114444</barkod>
-    <eanBarkod>6976068114444</eanBarkod>
-    <baznaCijena>119.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>119.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Mikrofoni</kategorija>
-    <poveznica>https://woolf.hr/hollyland-lark-m2-mobile-usb-c-duo-bezicni-mikrofon-proizvod-12538/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001430</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6976068114444</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>Hollyland Hollyland Lark MAX 2 Combo - bežični mikrofon</naziv>
     <sifra>sm-001437</sifra>
     <marka>Hollyland</marka>
@@ -100587,6 +100468,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-001431</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>Hollyland Lark M2 Mobile USB-C (Duo) - bežični mikrofon</naziv>
+    <sifra>sm-001430</sifra>
+    <marka>Hollyland</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>119.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>119.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Mikrofoni</kategorija>
+    <poveznica>https://woolf.hr/hollyland-lark-m2-mobile-usb-c-duo-bezicni-mikrofon-proizvod-12538/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001430</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -120012,6 +119921,34 @@
     <varijante>
       <varijanta>
         <sifra>AREH_CRVENA</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KAPA ZA ODRASLE</naziv>
+    <sifra>UME233M400_41</sifra>
+    <marka>UMBRO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>10.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>10.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Odjeća - Kape - Zimske kape</kategorija>
+    <poveznica>https://woolf.hr/kapa-za-odrasle-proizvod-9566/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>UME233M400_41</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -148329,34 +148266,6 @@
   </proizvod>
   <proizvod>
     <naziv>KUĆNE PAPUČE</naziv>
-    <sifra>100617_BLUE3</sifra>
-    <marka></marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>21.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>21.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>21.99</baznaCijena>
-    <datumBazneCijene>2026-12-08</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>21.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija></kategorija>
-    <poveznica>https://woolf.hr/kucne-papuce-proizvod-13037/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>100617_BLUE3</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>KUĆNE PAPUČE</naziv>
     <sifra>WLFP83_BLACK</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -162134,7 +162043,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110674524</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_PERLA-41</sifra>
@@ -162610,14 +162519,14 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110474506</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110474513</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-43</sifra>
@@ -162652,14 +162561,14 @@
         <velicina>47</velicina>
         <boja>crna</boja>
         <barkod>1100110652980</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-48</sifra>
         <velicina>48</velicina>
         <boja>crna</boja>
         <barkod>1100110701794</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162694,7 +162603,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110206268</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_WHITE-43</sifra>
@@ -164339,7 +164248,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110482341</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_N_BLACK-41</sifra>
@@ -164402,7 +164311,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110474483</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_N_WHITE-41</sifra>
@@ -166355,7 +166264,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476128</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-42</sifra>
@@ -166432,7 +166341,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110475275</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-42</sifra>
@@ -167048,7 +166957,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658760</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_SILVER-39</sifra>
@@ -167356,7 +167265,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110658265</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3300_N_BLACK-38</sifra>
@@ -168322,7 +168231,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110659132</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_WHITE-40</sifra>
@@ -170898,7 +170807,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110708038</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6204_BLACK-40</sifra>
@@ -174860,7 +174769,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110703361</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -176239,48 +176148,6 @@
         <velicina>27</velicina>
         <boja>crna]]&gt;&lt;![CDATA[ljubicasta]]&gt;&lt;![CDATA[pink</boja>
         <barkod>1100110475770</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>LOTTO TENISICE GROTON</naziv>
-    <sifra>2400330X_BLACK</sifra>
-    <marka>LOTTO</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>39.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
-    <barkod>1100110626653, 1100110626660, 1100110626677</barkod>
-    <eanBarkod>1100110626653, 1100110626660, 1100110626677</eanBarkod>
-    <baznaCijena>53.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>53.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-groton-proizvod-11261/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>2400330X_BLACK-47</sifra>
-        <velicina>47</velicina>
-        <boja>crna</boja>
-        <barkod>1100110626653</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400330X_BLACK-48</sifra>
-        <velicina>48</velicina>
-        <boja>crna</boja>
-        <barkod>1100110626660</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2400330X_BLACK-49</sifra>
-        <velicina>49</velicina>
-        <boja>crna</boja>
-        <barkod>1100110626677</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -178465,7 +178332,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110713674</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>A66_BLACKW-38</sifra>
@@ -224321,6 +224188,62 @@
         <sifra>3012_BEIGE-XY</sifra>
         <velicina></velicina>
         <boja>bez</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NW DEKA S IGRAČKOM</naziv>
+    <sifra>WLFP0447_BROWN</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>19.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
+    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11065/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP0447_BROWN-XY</sifra>
+        <velicina></velicina>
+        <boja>smeda</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NW DEKA S IGRAČKOM</naziv>
+    <sifra>WLFP0447_GREY</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>19.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
+    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11066/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP0447_GREY-XY</sifra>
+        <velicina></velicina>
+        <boja>siva</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -294776,6 +294699,76 @@
   </proizvod>
   <proizvod>
     <naziv>SEKLO KUĆNE PAPUČE</naziv>
+    <sifra>100617_BLUE3</sifra>
+    <marka>SEKLO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>21.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>21.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>21.99</baznaCijena>
+    <datumBazneCijene>2026-12-08</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>21.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Muško - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/kucne-papuce-proizvod-13037/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>100617_BLUE3-40</sifra>
+        <velicina>40</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-41</sifra>
+        <velicina>41</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-42</sifra>
+        <velicina>42</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-43</sifra>
+        <velicina>43</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-44</sifra>
+        <velicina>44</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-45</sifra>
+        <velicina>45</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>100617_BLUE3-46</sifra>
+        <velicina>46</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>SEKLO KUĆNE PAPUČE</naziv>
     <sifra>100617_BROWN</sifra>
     <marka>SEKLO</marka>
     <netoKolicina></netoKolicina>
@@ -295519,7 +295512,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110694010</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>150111_BLACK-36.5</sifra>
@@ -347373,6 +347366,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>TENISICE GROTON</naziv>
+    <sifra>2400330X_BLACK</sifra>
+    <marka>LOTTO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>53.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>53.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-groton-proizvod-11261/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>2400330X_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>TENISICE HANNAH</naziv>
     <sifra>S11335_PS013</sifra>
     <marka>CHAMPION</marka>
@@ -378607,34 +378628,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>UMBRO KAPA ZA ODRASLE</naziv>
-    <sifra>UME233M400_41</sifra>
-    <marka>UMBRO</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>10.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>10.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Odjeća - Kape - Zimske kape</kategorija>
-    <poveznica>https://woolf.hr/kapa-za-odrasle-proizvod-9566/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>UME233M400_41-XY</sifra>
-        <velicina></velicina>
-        <boja>zuta</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>UMBRO KOPAČKE LUA</naziv>
     <sifra>8188OU_LUA</sifra>
     <marka>UMBRO</marka>
@@ -379813,7 +379806,7 @@
         <velicina>38</velicina>
         <boja>pink</boja>
         <barkod>1100110506528</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>UMF231B119_01-39</sifra>
@@ -386085,21 +386078,21 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110624512</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-39</sifra>
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110624529</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-40</sifra>
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110624536</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-41</sifra>
@@ -386113,35 +386106,35 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110230539</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-43</sifra>
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110230546</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-44</sifra>
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110230553</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-45</sifra>
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110230560</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SABBAS_BLACK-46</sifra>
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110230577</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>

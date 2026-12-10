@@ -1,9 +1,9 @@
 {
   "verzija": 1,
-  "generatedAt": "2026-12-09T06:20:16+01:00",
+  "generatedAt": "2026-12-10T07:50:16+01:00",
   "izvor": "Marker admin: Webshop › Načini dostave (Hrvatska) i Načini plaćanja (doplate)",
   "napomenaBazne": "Bazna cijena: cijena na dan 10. 9. 2026., a za uslugu uvedenu poslije cijena na dan uvođenja (NN 132/2026).",
-  "hash": "ded68707a2620412199f59d8d3e9cbf4fe609e4a",
+  "hash": "f284e3c74ed5bd2302466ab5f1ab7017e3322e2a",
   "usluge": [
     {
       "kljuc": "dostava-19",
@@ -114,6 +114,17 @@
       "markerId": 32,
       "bazna": 3,
       "datumBazne": "2026-11-26"
+    },
+    {
+      "kljuc": "zamjena-35",
+      "vrsta": "zamjena",
+      "naziv": "Usluga zamjene artikla (Zamjena – GLS)",
+      "cijena": 5.99,
+      "poseban": "NE",
+      "napomena": "Besplatno za narudžbe iznad 100.000,00 €",
+      "markerId": 35,
+      "bazna": 5.99,
+      "datumBazne": "2026-12-10"
     }
   ]
 }
