@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-10T23:10:08.903Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-11T23:46:06.253Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>89</brojPohrane>
-    <datumCjenika>11. 12. 2026.</datumCjenika>
+    <brojPohrane>90</brojPohrane>
+    <datumCjenika>12. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -3423,7 +3423,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_BLACK-43</sifra>
@@ -3889,6 +3889,34 @@
     <varijante>
       <varijanta>
         <sifra>203397_BLK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>ANATOMSKE KLOMPE</naziv>
+    <sifra>HPF352_S001_PINKBUTERFY</sifra>
+    <marka>HIT SHOES</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>22.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>22.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>24.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>24.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12867/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>HPF352_S001_PINKBUTERFY</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -26858,6 +26886,34 @@
   </proizvod>
   <proizvod>
     <naziv>ANATOMSKE NATIKAČE</naziv>
+    <sifra>4371_WHITE</sifra>
+    <marka>SANITAL</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>32.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>32.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Natikače</kategorija>
+    <poveznica>https://woolf.hr/anatomske-natikace-proizvod-7780/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>4371_WHITE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>ANATOMSKE NATIKAČE</naziv>
     <sifra>1436_NAVY</sifra>
     <marka>LIBER LIGHT</marka>
     <netoKolicina></netoKolicina>
@@ -38269,7 +38325,7 @@
         <velicina>39</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_BROWN-40</sifra>
@@ -42791,7 +42847,7 @@
         <velicina>37</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_GOLDWHT-38</sifra>
@@ -46088,7 +46144,7 @@
         <velicina>37</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA200_GOLDWHT-38</sifra>
@@ -53459,7 +53515,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110629999</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>CHF251F120_10-40</sifra>
@@ -61530,7 +61586,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110652324</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SAR60_WHITE-38</sifra>
@@ -61712,7 +61768,7 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110025593</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SAN_CRNE-45</sifra>
@@ -72023,7 +72079,7 @@
         <velicina>42</velicina>
         <boja>ljubicasta</boja>
         <barkod>1100110667274</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -72156,7 +72212,7 @@
         <velicina>41</velicina>
         <boja>zuta</boja>
         <barkod>1100110667335</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_YELLOW-42</sifra>
@@ -78624,7 +78680,7 @@
         <velicina>39</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>13466_1FLOWER-40</sifra>
@@ -81442,6 +81498,34 @@
     <varijante>
       <varijanta>
         <sifra>TXY006_BEIGE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>GLEŽNJAČE</naziv>
+    <sifra>C882_BLACK</sifra>
+    <marka>SIXTH SENS</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>30.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>30.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>39.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Gležnjače</kategorija>
+    <poveznica>https://woolf.hr/gleznjace-proizvod-11150/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>C882_BLACK</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -99469,76 +99553,6 @@
   </proizvod>
   <proizvod>
     <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
-    <sifra>HPF352_S001_PINKBUTERFY</sifra>
-    <marka>HIT SHOES</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>22.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>22.99</cijenaZaJedinicuMjere>
-    <barkod>1100110713308, 1100110713315, 1100110713322, 1100110713339, 1100110713346, 1100110713353, 1100110713360</barkod>
-    <eanBarkod>1100110713308, 1100110713315, 1100110713322, 1100110713339, 1100110713346, 1100110713353, 1100110713360</eanBarkod>
-    <baznaCijena>24.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>24.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12867/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-36</sifra>
-        <velicina>36</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713308</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-37</sifra>
-        <velicina>37</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713315</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-38</sifra>
-        <velicina>38</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713322</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-39</sifra>
-        <velicina>39</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713339</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-40</sifra>
-        <velicina>40</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713346</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-41</sifra>
-        <velicina>41</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713353</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>HPF352_S001_PINKBUTERFY-42</sifra>
-        <velicina>42</velicina>
-        <boja>pink</boja>
-        <barkod>1100110713360</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
     <sifra>HPF352_S62_BROWN</sifra>
     <marka>HIT SHOES</marka>
     <netoKolicina></netoKolicina>
@@ -116879,7 +116893,7 @@
         <velicina>38</velicina>
         <boja>zelena</boja>
         <barkod>1100110680198</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>10179_1OLIVE-39</sifra>
@@ -119921,34 +119935,6 @@
     <varijante>
       <varijanta>
         <sifra>AREH_CRVENA</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>KAPA ZA ODRASLE</naziv>
-    <sifra>UME233M400_41</sifra>
-    <marka>UMBRO</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>10.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>10.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Muško - Odjeća - Kape - Zimske kape</kategorija>
-    <poveznica>https://woolf.hr/kapa-za-odrasle-proizvod-9566/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>UME233M400_41</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -162561,14 +162547,14 @@
         <velicina>47</velicina>
         <boja>crna</boja>
         <barkod>1100110652980</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-48</sifra>
         <velicina>48</velicina>
         <boja>crna</boja>
         <barkod>1100110701794</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163065,7 +163051,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod>1100110559937</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_WHITE-37</sifra>
@@ -166173,7 +166159,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110495631</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_BLACK-40</sifra>
@@ -169904,7 +169890,7 @@
         <velicina>39</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>20332_PANDA-40</sifra>
@@ -170163,7 +170149,7 @@
         <velicina>40</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>154628_DAISY-41</sifra>
@@ -176405,76 +176391,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>LOTTO TENISICE MARAN</naziv>
-    <sifra>LTF251M109_10</sifra>
-    <marka>LOTTO</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>39.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
-    <barkod>1100110656032, 1100110656049, 1100110656056, 1100110656063, 1100110656070, 1100110656087, 1100110656094</barkod>
-    <eanBarkod>1100110656032, 1100110656049, 1100110656056, 1100110656063, 1100110656070, 1100110656087, 1100110656094</eanBarkod>
-    <baznaCijena>57.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>57.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-maran-proizvod-11713/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>LTF251M109_10-40</sifra>
-        <velicina>40</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656032</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-41</sifra>
-        <velicina>41</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656049</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-42</sifra>
-        <velicina>42</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656056</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-43</sifra>
-        <velicina>43</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656063</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-44</sifra>
-        <velicina>44</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656070</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-45</sifra>
-        <velicina>45</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656087</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>LTF251M109_10-46</sifra>
-        <velicina>46</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110656094</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>LOTTO TENISICE MEDO</naziv>
     <sifra>LTF241B119_64</sifra>
     <marka>LOTTO</marka>
@@ -178332,7 +178248,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110713674</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>A66_BLACKW-38</sifra>
@@ -185913,7 +185829,7 @@
         <velicina>40</velicina>
         <boja>bez</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NPF352_A26-41</sifra>
@@ -226940,7 +226856,7 @@
         <velicina>40</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BORDO-41</sifra>
@@ -228809,7 +228725,7 @@
         <velicina>41</velicina>
         <boja>bez</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292061,7 +291977,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538796</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-43</sifra>
@@ -292082,7 +291998,7 @@
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110538826</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>750_1BLACK-46</sifra>
@@ -292299,7 +292215,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538413</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292334,7 +292250,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110538437</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1WHITE-39</sifra>
@@ -292425,7 +292341,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538291</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292495,7 +292411,7 @@
         <velicina>42</velicina>
         <boja>plava</boja>
         <barkod>1100110538352</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292565,7 +292481,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110538239</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292621,21 +292537,21 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110538086</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538093</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_1BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538109</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292740,7 +292656,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110538123</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_WHITE-38</sifra>
@@ -292929,14 +292845,14 @@
         <velicina>37</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110546227</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4350_FLOWER_WHT-38</sifra>
         <velicina>38</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110546234</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4350_FLOWER_WHT-39</sifra>
@@ -293013,7 +292929,7 @@
         <velicina>40</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110472038</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4350_FLOWER-41</sifra>
@@ -293314,7 +293230,7 @@
         <velicina>37</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110538604</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4372_1FLOWER-38</sifra>
@@ -293482,69 +293398,6 @@
         <velicina>42</velicina>
         <boja>plava</boja>
         <barkod>1100110127822</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>SANITAL ANATOMSKE NATIKAČE</naziv>
-    <sifra>4371_WHITE</sifra>
-    <marka>SANITAL</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
-    <barkod>1100110420183, 1100110420190, 1100110420206, 1100110420213, 1100110420220, 1100110420237</barkod>
-    <eanBarkod>1100110420183, 1100110420190, 1100110420206, 1100110420213, 1100110420220, 1100110420237</eanBarkod>
-    <baznaCijena>32.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>32.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Natikače</kategorija>
-    <poveznica>https://woolf.hr/anatomske-natikace-proizvod-7780/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>4371_WHITE-37</sifra>
-        <velicina>37</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420183</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>4371_WHITE-38</sifra>
-        <velicina>38</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420190</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>4371_WHITE-39</sifra>
-        <velicina>39</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420206</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>4371_WHITE-40</sifra>
-        <velicina>40</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420213</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>4371_WHITE-41</sifra>
-        <velicina>41</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420220</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>4371_WHITE-42</sifra>
-        <velicina>42</velicina>
-        <boja>cvjetna</boja>
-        <barkod>1100110420237</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -295232,76 +295085,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>SIXTH SENS GLEŽNJAČE</naziv>
-    <sifra>C882_BLACK</sifra>
-    <marka>SIXTH SENS</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>30.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>30.99</cijenaZaJedinicuMjere>
-    <barkod>1100110620279, 1100110620286, 1100110620293, 1100110620309, 1100110620316, 1100110620323, 1100110620330</barkod>
-    <eanBarkod>1100110620279, 1100110620286, 1100110620293, 1100110620309, 1100110620316, 1100110620323, 1100110620330</eanBarkod>
-    <baznaCijena>39.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Gležnjače</kategorija>
-    <poveznica>https://woolf.hr/gleznjace-proizvod-11150/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>C882_BLACK-36</sifra>
-        <velicina>36</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620279</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-37</sifra>
-        <velicina>37</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620286</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-38</sifra>
-        <velicina>38</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620293</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-39</sifra>
-        <velicina>39</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620309</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-40</sifra>
-        <velicina>40</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620316</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-41</sifra>
-        <velicina>41</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620323</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>C882_BLACK-42</sifra>
-        <velicina>42</velicina>
-        <boja>crna</boja>
-        <barkod>1100110620330</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -297038,7 +296821,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-41</sifra>
@@ -351091,6 +350874,34 @@
   </proizvod>
   <proizvod>
     <naziv>TENISICE MARAN</naziv>
+    <sifra>LTF251M109_10</sifra>
+    <marka>LOTTO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>57.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>57.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-maran-proizvod-11713/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>LTF251M109_10</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>TENISICE MARAN</naziv>
     <sifra>LTF251M109_01</sifra>
     <marka>LOTTO</marka>
     <netoKolicina></netoKolicina>
@@ -378623,6 +378434,34 @@
         <velicina>45-47</velicina>
         <boja>bijela</boja>
         <barkod>1100110208057</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>UMBRO KAPA ZA ODRASLE</naziv>
+    <sifra>UME233M400_41</sifra>
+    <marka>UMBRO</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>10.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>10.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>10.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>10.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Muško - Odjeća - Kape - Zimske kape</kategorija>
+    <poveznica>https://woolf.hr/kapa-za-odrasle-proizvod-9566/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>UME233M400_41-XY</sifra>
+        <velicina></velicina>
+        <boja>zuta</boja>
+        <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
