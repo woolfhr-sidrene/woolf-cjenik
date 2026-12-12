@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-11T23:46:06.253Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-12T23:02:56.494Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>90</brojPohrane>
-    <datumCjenika>12. 12. 2026.</datumCjenika>
+    <brojPohrane>91</brojPohrane>
+    <datumCjenika>13. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -4182,15 +4182,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12761/</poveznica>
@@ -22578,15 +22578,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija></kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-12825/</poveznica>
@@ -22901,34 +22901,6 @@
     <varijante>
       <varijanta>
         <sifra>NPF362_K_RED</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>ANATOMSKE NATIKAČE</naziv>
-    <sifra>NPF352_K_DRED</sifra>
-    <marka>NALLAN</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>27.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>27.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija></kategorija>
-    <poveznica>https://woolf.hr/anatomske-natikace-proizvod-12744/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>NPF352_K_DRED</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -38570,7 +38542,7 @@
         <velicina>41</velicina>
         <boja>sareno</boja>
         <barkod>1100110716958</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -43127,7 +43099,7 @@
         <velicina>37</velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_PERLAWHT-38</sifra>
@@ -43414,14 +43386,14 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-39</sifra>
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-40</sifra>
@@ -72114,7 +72086,7 @@
         <velicina>37</velicina>
         <boja>crvena</boja>
         <barkod>1100110667366</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_RED-38</sifra>
@@ -76538,7 +76510,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110705440</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_322_PWDSILV_K-41</sifra>
@@ -99442,7 +99414,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_PANDA-38</sifra>
@@ -161945,7 +161917,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110707543</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_BLACK-39</sifra>
@@ -162029,7 +162001,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110674524</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_PERLA-41</sifra>
@@ -162085,7 +162057,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110679109</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_WHITE-39</sifra>
@@ -162190,7 +162162,7 @@
         <velicina>48</velicina>
         <boja>crna</boja>
         <barkod>1100110683441</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162505,14 +162477,14 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110474506</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110474513</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-43</sifra>
@@ -162540,7 +162512,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110474551</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_BLACK-47</sifra>
@@ -162589,7 +162561,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110206268</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_WHITE-43</sifra>
@@ -162624,7 +162596,7 @@
         <velicina>47</velicina>
         <boja>bijela</boja>
         <barkod>1100110683458</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>700_M_WHITE-48</sifra>
@@ -162813,14 +162785,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162932,7 +162904,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>991_WHITE-40</sifra>
@@ -162953,7 +162925,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163275,7 +163247,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110167033</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_WHITE-40</sifra>
@@ -164031,14 +164003,14 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110474346</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_BLACK-44</sifra>
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110474353</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_BLACK-45</sifra>
@@ -164171,7 +164143,7 @@
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod>1100110482280</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_M_WHITE-46</sifra>
@@ -164717,7 +164689,7 @@
         <velicina>41</velicina>
         <boja>pink</boja>
         <barkod>1100110309143</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_PERLA-42</sifra>
@@ -164759,7 +164731,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110206190</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_WHITE-38</sifra>
@@ -165522,7 +165494,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110507716</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165585,7 +165557,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110529534</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>900_1WHITE-41</sifra>
@@ -165956,7 +165928,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_BLACK-39</sifra>
@@ -165970,14 +165942,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166019,7 +165991,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110658517</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_WHITE-39</sifra>
@@ -166096,7 +166068,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>913_WHITE-41</sifra>
@@ -166250,14 +166222,14 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476128</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-42</sifra>
         <velicina>42</velicina>
         <boja>srebrna</boja>
         <barkod>1100110708434</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166299,7 +166271,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110475237</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-38</sifra>
@@ -166838,7 +166810,7 @@
         <velicina>41</velicina>
         <boja>zelena</boja>
         <barkod>1100110658616</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166880,7 +166852,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110665294</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_PERLA-39</sifra>
@@ -166950,7 +166922,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658777</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_SILVER-40</sifra>
@@ -167006,7 +166978,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110658647</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_WHITE-39</sifra>
@@ -167125,7 +167097,7 @@
         <velicina>37</velicina>
         <boja>srebrna</boja>
         <barkod>1100110709158</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_PERLA_L-38</sifra>
@@ -167587,7 +167559,7 @@
         <velicina>35</velicina>
         <boja>bijela</boja>
         <barkod>1100110615374</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_WHITE-36</sifra>
@@ -167622,7 +167594,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110507761</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_WHITE-41</sifra>
@@ -168035,7 +168007,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110490186</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5001_WHITE-41</sifra>
@@ -168091,7 +168063,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110659194</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_BLACK-40</sifra>
@@ -168147,7 +168119,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110659064</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_PERLA-39</sifra>
@@ -168217,7 +168189,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110659132</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_WHITE-40</sifra>
@@ -169134,7 +169106,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110025630</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-39</sifra>
@@ -169323,7 +169295,7 @@
         <velicina>36</velicina>
         <boja>pink</boja>
         <barkod>1100110645494</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-37</sifra>
@@ -169337,7 +169309,7 @@
         <velicina>38</velicina>
         <boja>pink</boja>
         <barkod>1100110645517</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-39</sifra>
@@ -169351,7 +169323,7 @@
         <velicina>40</velicina>
         <boja>pink</boja>
         <barkod>1100110645531</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-41</sifra>
@@ -169393,7 +169365,7 @@
         <velicina>36</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645562</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-37</sifra>
@@ -169407,7 +169379,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645586</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-39</sifra>
@@ -169421,7 +169393,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645609</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-41</sifra>
@@ -169463,7 +169435,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110473738</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-42</sifra>
@@ -169484,14 +169456,14 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110473769</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-45</sifra>
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110473776</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-46</sifra>
@@ -170149,7 +170121,7 @@
         <velicina>40</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>154628_DAISY-41</sifra>
@@ -170226,7 +170198,7 @@
         <velicina>42</velicina>
         <boja>sareno</boja>
         <barkod>1100110573612</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -185510,15 +185482,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>35.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>35.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>45.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>45.99</cijenaZaJedinicuMjere>
     <barkod>1100110640901, 1100110640918, 1100110640925, 1100110640932, 1100110640949, 1100110640956</barkod>
     <eanBarkod>1100110640901, 1100110640918, 1100110640925, 1100110640932, 1100110640949, 1100110640956</eanBarkod>
     <baznaCijena>39.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>45.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-11476/</poveznica>
@@ -185549,7 +185521,7 @@
         <velicina>40</velicina>
         <boja>cvjetna</boja>
         <barkod>1100110640932</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>N357_3_FLOWER-41</sifra>
@@ -185573,15 +185545,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12758/</poveznica>
@@ -185643,15 +185615,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12759/</poveznica>
@@ -185713,15 +185685,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12760/</poveznica>
@@ -185783,15 +185755,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod>1100110706911</barkod>
     <eanBarkod>1100110706911</eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12762/</poveznica>
@@ -185853,15 +185825,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod>1100110706928, 1100110706935, 1100110706942, 1100110706959, 1100110706966, 1100110706973, 1100110706980</barkod>
     <eanBarkod>1100110706928, 1100110706935, 1100110706942, 1100110706959, 1100110706966, 1100110706973, 1100110706980</eanBarkod>
     <baznaCijena>26.90</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.90</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
     <poveznica>https://woolf.hr/anatomske-klompe-proizvod-12763/</poveznica>
@@ -185919,19 +185891,82 @@
   </proizvod>
   <proizvod>
     <naziv>NALLAN ANATOMSKE NATIKAČE</naziv>
+    <sifra>NPF352_K_DRED</sifra>
+    <marka>NALLAN</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>27.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Natikače</kategorija>
+    <poveznica>https://woolf.hr/anatomske-natikace-proizvod-12744/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>NPF352_K_DRED-37</sifra>
+        <velicina>37</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>NPF352_K_DRED-38</sifra>
+        <velicina>38</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>NPF352_K_DRED-39</sifra>
+        <velicina>39</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>NPF352_K_DRED-40</sifra>
+        <velicina>40</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>NPF352_K_DRED-41</sifra>
+        <velicina>41</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>NPF352_K_DRED-42</sifra>
+        <velicina>42</velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NALLAN ANATOMSKE NATIKAČE</naziv>
     <sifra>NPF352_LA012_BORDO</sifra>
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110649409, 1100110649416, 1100110649423, 1100110649430, 1100110649447, 1100110649454</barkod>
     <eanBarkod>1100110649409, 1100110649416, 1100110649423, 1100110649430, 1100110649447, 1100110649454</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11611/</poveznica>
@@ -185986,15 +186021,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110649102, 1100110649119, 1100110649126, 1100110649133, 1100110649140, 1100110649157</barkod>
     <eanBarkod>1100110649102, 1100110649119, 1100110649126, 1100110649133, 1100110649140, 1100110649157</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11606/</poveznica>
@@ -186049,15 +186084,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110705655, 1100110705662, 1100110705679, 1100110705686, 1100110705693, 1100110705709</barkod>
     <eanBarkod>1100110705655, 1100110705662, 1100110705679, 1100110705686, 1100110705693, 1100110705709</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-12746/</poveznica>
@@ -186112,15 +186147,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11586/</poveznica>
@@ -186175,15 +186210,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110647993, 1100110648006, 1100110648013, 1100110648020, 1100110648037, 1100110648044</barkod>
     <eanBarkod>1100110647993, 1100110648006, 1100110648013, 1100110648020, 1100110648037, 1100110648044</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11588/</poveznica>
@@ -186238,15 +186273,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110647801, 1100110647818, 1100110647825, 1100110647832, 1100110647849, 1100110647856</barkod>
     <eanBarkod>1100110647801, 1100110647818, 1100110647825, 1100110647832, 1100110647849, 1100110647856</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11585/</poveznica>
@@ -186301,15 +186336,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>25.19</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>25.19</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-12756/</poveznica>
@@ -186364,15 +186399,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110649225, 1100110649232, 1100110649249, 1100110649256, 1100110649263, 1100110649270</barkod>
     <eanBarkod>1100110649225, 1100110649232, 1100110649249, 1100110649256, 1100110649263, 1100110649270</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11608/</poveznica>
@@ -186427,15 +186462,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod>1100110655509, 1100110655516, 1100110655523, 1100110655530, 1100110655547, 1100110655554</barkod>
     <eanBarkod>1100110655509, 1100110655516, 1100110655523, 1100110655530, 1100110655547, 1100110655554</eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11704/</poveznica>
@@ -186490,15 +186525,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11584/</poveznica>
@@ -186553,15 +186588,15 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>27.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>27.99</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>34.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Natikače</kategorija>
     <poveznica>https://woolf.hr/anatomske-natikace-proizvod-11583/</poveznica>
@@ -235662,7 +235697,7 @@
         <velicina>34</velicina>
         <boja>crna</boja>
         <barkod>1100110716781</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2018002_BLACK-35</sifra>
@@ -292334,7 +292369,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538284</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1BLACK-42</sifra>
@@ -296821,7 +296856,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-41</sifra>
@@ -385427,7 +385462,7 @@
         <velicina>25</velicina>
         <boja>sareno</boja>
         <barkod>1100110506153</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502293_PINK-26</sifra>
