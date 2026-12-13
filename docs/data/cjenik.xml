@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-12T23:02:56.494Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-13T23:14:43.150Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>91</brojPohrane>
-    <datumCjenika>13. 12. 2026.</datumCjenika>
+    <brojPohrane>92</brojPohrane>
+    <datumCjenika>14. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -42987,7 +42987,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_N_WHITE-42</sifra>
@@ -71687,7 +71687,7 @@
         <velicina>40</velicina>
         <boja>siva</boja>
         <barkod>1100110667182</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_1GREY-41</sifra>
@@ -100989,6 +100989,34 @@
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>IMPREGNACIJSKI SPREJ  250 ML</naziv>
+    <sifra>3040_NATUR</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>7.49</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>7.49</cijenaZaJedinicuMjere>
+    <barkod>1100110628244</barkod>
+    <eanBarkod>1100110628244</eanBarkod>
+    <baznaCijena>7.49</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>7.49</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/impregnacijski-sprej-250-ml-proizvod-11282/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3040_NATUR</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>1100110628244</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -163954,7 +163982,7 @@
         <velicina>41</velicina>
         <boja>zelena</boja>
         <barkod>1100110710222</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_GREEPEARL-42</sifra>
@@ -167174,7 +167202,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110709110</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-40</sifra>
@@ -167244,7 +167272,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110658296</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3300_N_BLACK-41</sifra>
@@ -169246,7 +169274,7 @@
         <velicina>39</velicina>
         <boja>zelena</boja>
         <barkod>1100110371966</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_MINT-40</sifra>
@@ -229166,7 +229194,7 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110530479</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NIF2357_BLACK-44</sifra>
@@ -256046,34 +256074,6 @@
         <velicina></velicina>
         <boja>bezbojno</boja>
         <barkod>1100110623133</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>PRESTIGE IMPREGNACIJSKI SPREJ  250 ML</naziv>
-    <sifra>3040_NATUR</sifra>
-    <marka>PRESTIGE</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>7.49</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>7.49</cijenaZaJedinicuMjere>
-    <barkod>1100110628244</barkod>
-    <eanBarkod>1100110628244</eanBarkod>
-    <baznaCijena>7.49</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>7.49</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
-    <poveznica>https://woolf.hr/impregnacijski-sprej-250-ml-proizvod-11282/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>3040_NATUR-XY</sifra>
-        <velicina></velicina>
-        <boja>bezbojno</boja>
-        <barkod>1100110628244</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -372676,9 +372676,9 @@
     <marka></marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>649.00</maloprodajnaCijena>
+    <maloprodajnaCijena>499.00</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>649.00</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>499.00</cijenaZaJedinicuMjere>
     <barkod>1100110382542</barkod>
     <eanBarkod>1100110382542</eanBarkod>
     <baznaCijena>899.00</baznaCijena>
