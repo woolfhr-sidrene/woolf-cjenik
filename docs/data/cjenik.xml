@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-14T23:16:51.369Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-16T01:29:47.493Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>93</brojPohrane>
-    <datumCjenika>15. 12. 2026.</datumCjenika>
+    <brojPohrane>94</brojPohrane>
+    <datumCjenika>16. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -2133,34 +2133,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>Akluer 480L-A traka za hodanje</naziv>
-    <sifra>sm-001608</sifra>
-    <marka></marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>219.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>199.00</baznaCijena>
-    <datumBazneCijene>2026-11-13</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
-    <poveznica>https://woolf.hr/akluer-480l-a-traka-za-hodanje-proizvod-13025/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001608</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>Akluer 480L-B traka za hodanje i trčanje</naziv>
     <sifra>sm-001550</sifra>
     <marka>AKLUER</marka>
@@ -2197,13 +2169,13 @@
     <maloprodajnaCijena>269.00</maloprodajnaCijena>
     <posebanOblikProdaje>NE</posebanOblikProdaje>
     <cijenaZaJedinicuMjere>269.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
+    <barkod>6978121150017</barkod>
+    <eanBarkod>6978121150017</eanBarkod>
     <baznaCijena>269.00</baznaCijena>
     <datumBazneCijene>2026-09-24</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>269.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
     <poveznica>https://woolf.hr/akluer-520a-a-traka-za-hodanje-s-masazom-stopala-proizvod-12962/</poveznica>
     <varijante>
@@ -2211,8 +2183,8 @@
         <sifra>sm-001593</sifra>
         <velicina></velicina>
         <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <barkod>6978121150017</barkod>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -2225,13 +2197,13 @@
     <maloprodajnaCijena>289.00</maloprodajnaCijena>
     <posebanOblikProdaje>NE</posebanOblikProdaje>
     <cijenaZaJedinicuMjere>289.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
+    <barkod>6978121150031</barkod>
+    <eanBarkod>6978121150031</eanBarkod>
     <baznaCijena>289.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>289.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
     <poveznica>https://woolf.hr/akluer-520a-b-traka-za-trcanje-s-masazom-stopala-proizvod-12948/</poveznica>
     <varijante>
@@ -2239,8 +2211,36 @@
         <sifra>sm-001551</sifra>
         <velicina></velicina>
         <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <barkod>6978121150031</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>AKLUER Akluer 480L-A traka za hodanje</naziv>
+    <sifra>sm-001608</sifra>
+    <marka>AKLUER</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>219.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
+    <barkod>6978121150000</barkod>
+    <eanBarkod>6978121150000</eanBarkod>
+    <baznaCijena>199.00</baznaCijena>
+    <datumBazneCijene>2026-11-13</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
+    <poveznica>https://woolf.hr/akluer-480l-a-traka-za-hodanje-proizvod-13025/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001608</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>6978121150000</barkod>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -42720,6 +42720,76 @@
   </proizvod>
   <proizvod>
     <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
+    <sifra>AA01_BLACKPUDER</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>56.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
+    <barkod>1100110707741, 1100110707758, 1100110707765, 1100110707772, 1100110707789, 1100110707796, 1100110707802</barkod>
+    <eanBarkod>1100110707741, 1100110707758, 1100110707765, 1100110707772, 1100110707789, 1100110707796, 1100110707802</eanBarkod>
+    <baznaCijena>62.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>62.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-12773/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-36</sifra>
+        <velicina>36</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707741</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-37</sifra>
+        <velicina>37</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707758</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-38</sifra>
+        <velicina>38</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707765</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-39</sifra>
+        <velicina>39</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707772</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-40</sifra>
+        <velicina>40</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707789</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-41</sifra>
+        <velicina>41</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707796</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>AA01_BLACKPUDER-42</sifra>
+        <velicina>42</velicina>
+        <boja>crna</boja>
+        <barkod>1100110707802</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
     <sifra>AA01_BLACKWHT</sifra>
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
@@ -43750,7 +43820,7 @@
         <velicina>40</velicina>
         <boja>zelena</boja>
         <barkod>1100110638670</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>KOA01_P_GREEN-41</sifra>
@@ -45450,83 +45520,6 @@
   </proizvod>
   <proizvod>
     <naziv>BIANCOMOLINA KLOMPE S OPRUGOM</naziv>
-    <sifra>KOF01_C_WHITE</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>54.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-oprugom-proizvod-11417/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-36</sifra>
-        <velicina>36</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-37</sifra>
-        <velicina>37</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-38</sifra>
-        <velicina>38</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-39</sifra>
-        <velicina>39</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-40</sifra>
-        <velicina>40</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-41</sifra>
-        <velicina>41</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-42</sifra>
-        <velicina>42</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOF01_C_WHITE-43</sifra>
-        <velicina>43</velicina>
-        <boja>bijela</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>BIANCOMOLINA KLOMPE S OPRUGOM</naziv>
     <sifra>KOF01_C1_PINK</sifra>
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
@@ -45927,7 +45920,7 @@
         <velicina>40</velicina>
         <boja>zlatna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA200_GOLDWHT-41</sifra>
@@ -75281,9 +75274,9 @@
     <marka>FRATELLI BABB</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>40.49</maloprodajnaCijena>
+    <maloprodajnaCijena>41.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>40.49</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>41.99</cijenaZaJedinicuMjere>
     <barkod>1100110705198, 1100110705204, 1100110705211, 1100110705228, 1100110705235, 1100110705242, 1100110705259</barkod>
     <eanBarkod>1100110705198, 1100110705204, 1100110705211, 1100110705228, 1100110705235, 1100110705242, 1100110705259</eanBarkod>
     <baznaCijena>44.99</baznaCijena>
@@ -124326,34 +124319,6 @@
   </proizvod>
   <proizvod>
     <naziv>KLOMPE S JASTUKOM</naziv>
-    <sifra>AA01_BLACKPUDER</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>56.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>62.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>62.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-12773/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>AA01_BLACKPUDER</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>KLOMPE S JASTUKOM</naziv>
     <sifra>AA01_W_GOLD</sifra>
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
@@ -129525,6 +129490,34 @@
     <varijante>
       <varijanta>
         <sifra>KOF05_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KLOMPE S OPRUGOM</naziv>
+    <sifra>KOF01_C_WHITE</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>49.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>54.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-oprugom-proizvod-11417/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>KOF01_C_WHITE</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -163513,7 +163506,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110644640</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-42</sifra>
@@ -165144,7 +165137,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110483942</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-41</sifra>
@@ -165263,7 +165256,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-38</sifra>
@@ -165284,7 +165277,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-41</sifra>
@@ -165851,7 +165844,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167069,7 +167062,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110709103</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-39</sifra>
@@ -167965,7 +167958,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110659194</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_BLACK-40</sifra>
@@ -169092,7 +169085,7 @@
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod>1100110473837</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_M_WHITE-46</sifra>
@@ -169148,14 +169141,14 @@
         <velicina>39</velicina>
         <boja>zelena</boja>
         <barkod>1100110371966</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_MINT-40</sifra>
         <velicina>40</velicina>
         <boja>zelena</boja>
         <barkod>1100110371973</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_MINT-41</sifra>
@@ -169225,7 +169218,7 @@
         <velicina>40</velicina>
         <boja>pink</boja>
         <barkod>1100110645531</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-41</sifra>
@@ -169288,14 +169281,14 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645593</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-40</sifra>
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645609</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-41</sifra>
@@ -238390,6 +238383,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>ONEDOTLEFT VAKUMSKI DRŽAČ ZA MOBITEL</naziv>
+    <sifra>OD_RUBY_HAZE</sifra>
+    <marka>ONEDOTLEFT</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>7.90</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>7.90</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>14.90</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>14.90</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Nosači za mobitel</kategorija>
+    <poveznica>https://woolf.hr/vakumski-drzac-za-mobitel-proizvod-9700/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>OD_RUBY_HAZE-XY</sifra>
+        <velicina></velicina>
+        <boja>crvena</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>Originalna baterija za JIMMY H9 Pro bežični usisiva</naziv>
     <sifra>sm-000459</sifra>
     <marka>JIMMY</marka>
@@ -292330,9 +292351,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110716965, 1100110538185, 1100110538192, 1100110538208, 1100110538215, 1100110538222, 1100110538239</barkod>
     <eanBarkod>1100110716965, 1100110538185, 1100110538192, 1100110538208, 1100110538215, 1100110538222, 1100110538239</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -380412,34 +380433,6 @@
     <varijante>
       <varijanta>
         <sifra>OD_SUMMER_BLUE</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>VAKUMSKI DRŽAČ ZA MOBITEL</naziv>
-    <sifra>OD_RUBY_HAZE</sifra>
-    <marka>ONEDOTLEFT</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>7.90</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>7.90</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>14.90</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>14.90</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Nosači za mobitel</kategorija>
-    <poveznica>https://woolf.hr/vakumski-drzac-za-mobitel-proizvod-9700/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>OD_RUBY_HAZE</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
