@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-17T06:05:35.367Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-18T06:06:00.694Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>95</brojPohrane>
-    <datumCjenika>17. 12. 2026.</datumCjenika>
+    <brojPohrane>96</brojPohrane>
+    <datumCjenika>18. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -124,9 +124,9 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>70mai  A410 Neo + RC21 - Dash Cam Set</naziv>
+    <naziv>70mai 70mai  A410 Neo + RC21 - Dash Cam Set</naziv>
     <sifra>sm-001603</sifra>
-    <marka></marka>
+    <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
     <maloprodajnaCijena>129.00</maloprodajnaCijena>
@@ -138,7 +138,7 @@
     <datumBazneCijene>2026-12-17</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>129.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
     <poveznica>https://woolf.hr/70mai-a410-neo-rc21-dash-cam-set-proizvod-13040/</poveznica>
     <varijante>
@@ -147,14 +147,14 @@
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>70mai  A900 + RC44H - Dash Cam Set</naziv>
+    <naziv>70mai 70mai  A900 + RC44H - Dash Cam Set</naziv>
     <sifra>sm-001604</sifra>
-    <marka></marka>
+    <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
     <maloprodajnaCijena>279.00</maloprodajnaCijena>
@@ -166,7 +166,7 @@
     <datumBazneCijene>2026-12-17</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>279.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
     <poveznica>https://woolf.hr/70mai-a900-rc44h-dash-cam-set-proizvod-13039/</poveznica>
     <varijante>
@@ -175,34 +175,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>70mai 70mai A510 Dash Cam set sa stražnjom kamerom RC11 - siva</naziv>
-    <sifra>sm-001377</sifra>
-    <marka>70mai</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>159.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>159.00</cijenaZaJedinicuMjere>
-    <barkod>6971669782740</barkod>
-    <eanBarkod>6971669782740</eanBarkod>
-    <baznaCijena>159.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>159.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
-    <poveznica>https://woolf.hr/70mai-a510-dash-cam-set-sa-straznjom-kamerom-rc11-siva-proizvod-12524/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001377</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6971669782740</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -676,6 +648,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-001341</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>70mai A510 Dash Cam set sa stražnjom kamerom RC11 - siva</naziv>
+    <sifra>sm-001377</sifra>
+    <marka>70mai</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>159.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>159.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>159.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>159.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
+    <poveznica>https://woolf.hr/70mai-a510-dash-cam-set-sa-straznjom-kamerom-rc11-siva-proizvod-12524/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001377</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -2245,9 +2245,37 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>Akluer 520A-A traka za hodanje s masažom stopala</naziv>
+    <naziv>AKLUER Akluer 480L-A traka za hodanje</naziv>
+    <sifra>sm-001608</sifra>
+    <marka>AKLUER</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>219.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
+    <barkod>6978121150000</barkod>
+    <eanBarkod>6978121150000</eanBarkod>
+    <baznaCijena>199.00</baznaCijena>
+    <datumBazneCijene>2026-11-13</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
+    <poveznica>https://woolf.hr/akluer-480l-a-traka-za-hodanje-proizvod-13025/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001608</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>6978121150000</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>AKLUER Akluer 520A-A traka za hodanje s masažom stopala</naziv>
     <sifra>sm-001593</sifra>
-    <marka></marka>
+    <marka>AKLUER</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
     <maloprodajnaCijena>269.00</maloprodajnaCijena>
@@ -2273,9 +2301,9 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>Akluer 520A-B traka za trčanje s masažom stopala</naziv>
+    <naziv>AKLUER Akluer 520A-B traka za trčanje s masažom stopala</naziv>
     <sifra>sm-001551</sifra>
-    <marka></marka>
+    <marka>AKLUER</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
     <maloprodajnaCijena>289.00</maloprodajnaCijena>
@@ -2296,34 +2324,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6978121150031</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>AKLUER Akluer 480L-A traka za hodanje</naziv>
-    <sifra>sm-001608</sifra>
-    <marka>AKLUER</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>219.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
-    <barkod>6978121150000</barkod>
-    <eanBarkod>6978121150000</eanBarkod>
-    <baznaCijena>199.00</baznaCijena>
-    <datumBazneCijene>2026-11-13</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
-    <poveznica>https://woolf.hr/akluer-480l-a-traka-za-hodanje-proizvod-13025/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001608</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6978121150000</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -38395,7 +38395,7 @@
         <velicina>41</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_BROWN-42</sifra>
@@ -75404,7 +75404,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110705235</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BLACK-41</sifra>
@@ -76174,7 +76174,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110615015</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_316_SILVER-42</sifra>
@@ -78848,7 +78848,7 @@
         <velicina>41</velicina>
         <boja>crna]]&gt;&lt;![CDATA[cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>15159_BLACK-42</sifra>
@@ -164213,7 +164213,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110474476</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V202_N_WHITE-40</sifra>
@@ -166166,7 +166166,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476111</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-41</sifra>
@@ -166250,7 +166250,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110475275</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-42</sifra>
@@ -166313,7 +166313,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>951_WHITE-41</sifra>
@@ -169057,7 +169057,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110025630</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-39</sifra>
@@ -171038,7 +171038,7 @@
         <velicina>40</velicina>
         <boja>plava</boja>
         <barkod>1100110474728</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>253_N_BLUE-41</sifra>
@@ -226828,14 +226828,14 @@
         <velicina>38</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BORDO-39</sifra>
         <velicina>39</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BORDO-40</sifra>
@@ -226905,7 +226905,7 @@
         <velicina>44</velicina>
         <boja>siva</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0321_GREY-45</sifra>
