@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-18T06:06:00.694Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-19T06:05:48.506Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>96</brojPohrane>
-    <datumCjenika>18. 12. 2026.</datumCjenika>
+    <brojPohrane>97</brojPohrane>
+    <datumCjenika>19. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -1208,6 +1208,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-001252</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>70mai M500 Dash Cam 128GB</naziv>
+    <sifra>sm-001453</sifra>
+    <marka></marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>169.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>169.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>169.00</baznaCijena>
+    <datumBazneCijene>2026-12-19</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>169.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
+    <poveznica>https://woolf.hr/70mai-m500-dash-cam-128gb-proizvod-13042/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001453</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -3507,7 +3535,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_BLACK-43</sifra>
@@ -43456,7 +43484,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WWHITE-37</sifra>
@@ -44688,76 +44716,6 @@
         <velicina>42</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
-    <sifra>KOA06_SILVER</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>44.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
-    <barkod>1100110639646, 1100110639653, 1100110639660, 1100110639677, 1100110639684, 1100110639691, 1100110639707</barkod>
-    <eanBarkod>1100110639646, 1100110639653, 1100110639660, 1100110639677, 1100110639684, 1100110639691, 1100110639707</eanBarkod>
-    <baznaCijena>54.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-11457/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>KOA06_SILVER-36</sifra>
-        <velicina>36</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639646</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-37</sifra>
-        <velicina>37</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639653</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-38</sifra>
-        <velicina>38</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639660</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-39</sifra>
-        <velicina>39</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639677</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-40</sifra>
-        <velicina>40</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639684</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-41</sifra>
-        <velicina>41</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639691</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA06_SILVER-42</sifra>
-        <velicina>42</velicina>
-        <boja>srebrna</boja>
-        <barkod>1100110639707</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -115001,6 +114959,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>JIMMY BX7 PRO ručni UV usisivač - sivi</naziv>
+    <sifra>sm-001022</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>149.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/jimmy-bx7-pro-rucni-uv-usisivac-sivi-proizvod-12587/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001022</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>JIMMY F8 Nano Ultrasonic sušilo za kosu</naziv>
     <sifra>sm-001039</sifra>
     <marka>JIMMY</marka>
@@ -115248,34 +115234,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6946499310975</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>JIMMY JIMMY BX7 PRO ručni UV usisivač - sivi</naziv>
-    <sifra>sm-001022</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
-    <barkod>6946499311330</barkod>
-    <eanBarkod>6946499311330</eanBarkod>
-    <baznaCijena>149.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/jimmy-bx7-pro-rucni-uv-usisivac-sivi-proizvod-12587/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001022</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6946499311330</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -124674,6 +124632,34 @@
     <varijante>
       <varijanta>
         <sifra>KOA05_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KLOMPE S JASTUKOM</naziv>
+    <sifra>KOA06_SILVER</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>54.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-11457/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>KOA06_SILVER</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -139878,6 +139864,34 @@
     <varijante>
       <varijanta>
         <sifra>1002_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KOŽNE ANATOMSKE KLOMPE</naziv>
+    <sifra>5001_RED</sifra>
+    <marka>LEON</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>36.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>36.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>45.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>45.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/kozne-anatomske-klompe-proizvod-8980/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>5001_RED</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -165340,7 +165354,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-42</sifra>
@@ -167111,7 +167125,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110709097</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-38</sifra>
@@ -167839,69 +167853,6 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490070</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>LEON KOŽNE ANATOMSKE KLOMPE</naziv>
-    <sifra>5001_RED</sifra>
-    <marka>LEON</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>36.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>36.99</cijenaZaJedinicuMjere>
-    <barkod>1100110490087, 1100110490094, 1100110490100, 1100110490117, 1100110490124, 1100110490131</barkod>
-    <eanBarkod>1100110490087, 1100110490094, 1100110490100, 1100110490117, 1100110490124, 1100110490131</eanBarkod>
-    <baznaCijena>45.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>45.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/kozne-anatomske-klompe-proizvod-8980/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>5001_RED-36</sifra>
-        <velicina>36</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490087</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>5001_RED-37</sifra>
-        <velicina>37</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490094</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>5001_RED-38</sifra>
-        <velicina>38</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490100</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>5001_RED-39</sifra>
-        <velicina>39</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490117</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>5001_RED-40</sifra>
-        <velicina>40</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490124</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>5001_RED-41</sifra>
-        <velicina>41</velicina>
-        <boja>crvena</boja>
-        <barkod>1100110490131</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -169358,7 +169309,7 @@
         <velicina>42</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645623</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -169414,7 +169365,7 @@
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110473776</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-46</sifra>
@@ -223936,6 +223887,55 @@
   </proizvod>
   <proizvod>
     <naziv>NW ČARAPE BEZ GUMICE 5 PACK</naziv>
+    <sifra>5971MED_GREY</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>14.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>14.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>14.99</baznaCijena>
+    <datumBazneCijene>2026-12-19</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>14.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Muško - Odjeća - Čarape</kategorija>
+    <poveznica>https://woolf.hr/carape-bez-gumice-5-pack-proizvod-13041/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>5971MED_GREY-39/40</sifra>
+        <velicina>39-40</velicina>
+        <boja>siva</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>5971MED_GREY-41/42</sifra>
+        <velicina>41-42</velicina>
+        <boja>siva</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>5971MED_GREY-43/44</sifra>
+        <velicina>43-44</velicina>
+        <boja>siva</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>5971MED_GREY-45/46</sifra>
+        <velicina>45-46</velicina>
+        <boja>siva</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NW ČARAPE BEZ GUMICE 5 PACK</naziv>
     <sifra>5971MED</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -223958,7 +223958,7 @@
         <velicina>39-40</velicina>
         <boja>crna</boja>
         <barkod>1100110716392</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5971MED-41/42</sifra>
@@ -223972,7 +223972,7 @@
         <velicina>43-44</velicina>
         <boja>crna</boja>
         <barkod>1100110716415</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5971MED-45/46</sifra>
@@ -231959,7 +231959,7 @@
         <velicina>39-42</velicina>
         <boja>bijela</boja>
         <barkod>1100110704283</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5971MZ_WHITE-39/43</sifra>
