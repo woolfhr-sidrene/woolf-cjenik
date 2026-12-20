@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-19T06:05:48.506Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-20T06:05:40.132Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>97</brojPohrane>
-    <datumCjenika>19. 12. 2026.</datumCjenika>
+    <brojPohrane>98</brojPohrane>
+    <datumCjenika>20. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -38584,7 +38584,7 @@
         <velicina>39</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_LEPTIR_B-40</sifra>
@@ -60613,7 +60613,7 @@
         <velicina>39</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2033_FLOWER-40</sifra>
@@ -78729,7 +78729,7 @@
         <velicina>39</velicina>
         <boja>sareno</boja>
         <barkod>1100110503442</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>15158_WHITE-40</sifra>
@@ -162162,7 +162162,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110683304</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_WHITE-43</sifra>
@@ -163128,7 +163128,7 @@
         <velicina>36</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658197</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_N_PERLA-37</sifra>
@@ -167566,7 +167566,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110507778</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_WHITE-42</sifra>
@@ -168091,7 +168091,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110659132</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_WHITE-40</sifra>
@@ -292600,7 +292600,7 @@
         <velicina>41</velicina>
         <boja>plava</boja>
         <barkod>1100110538024</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_NAVY-42</sifra>
