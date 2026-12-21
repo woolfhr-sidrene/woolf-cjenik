@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-20T06:05:40.132Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-21T06:05:37.565Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>98</brojPohrane>
-    <datumCjenika>20. 12. 2026.</datumCjenika>
+    <brojPohrane>99</brojPohrane>
+    <datumCjenika>21. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -3696,7 +3696,7 @@
         <velicina>40</velicina>
         <boja>novine</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_NEWS-41</sifra>
@@ -42945,7 +42945,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_BLACKWHT-40</sifra>
@@ -61572,7 +61572,7 @@
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110025609</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>SAN_CRNE-46</sifra>
@@ -71729,7 +71729,7 @@
         <velicina>41</velicina>
         <boja>siva</boja>
         <barkod>1100110667120</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREY-42</sifra>
@@ -75502,7 +75502,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110591388</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_FLOWER-41</sifra>
@@ -121142,7 +121142,7 @@
         <velicina>43</velicina>
         <boja>siva</boja>
         <barkod>1100110702128</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>26K0051001_GREY-44</sifra>
@@ -162414,7 +162414,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165340,7 +165340,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-40</sifra>
@@ -165963,7 +165963,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110658524</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_WHITE-40</sifra>
@@ -168959,7 +168959,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110025739</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41blk-42</sifra>
@@ -236186,69 +236186,6 @@
   </proizvod>
   <proizvod>
     <naziv>NW TENISICE</naziv>
-    <sifra>2008_WHITE</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>21.09</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>21.09</cijenaZaJedinicuMjere>
-    <barkod>1100110454188, 1100110454195, 1100110454201, 1100110454218, 1100110454225, 1100110454232</barkod>
-    <eanBarkod>1100110454188, 1100110454195, 1100110454201, 1100110454218, 1100110454225, 1100110454232</eanBarkod>
-    <baznaCijena>26.41</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>26.41</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-proizvod-8312/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>2008_WHITE-36</sifra>
-        <velicina>36</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454188</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2008_WHITE-37</sifra>
-        <velicina>37</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454195</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2008_WHITE-38</sifra>
-        <velicina>38</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454201</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2008_WHITE-39</sifra>
-        <velicina>39</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454218</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2008_WHITE-40</sifra>
-        <velicina>40</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454225</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>2008_WHITE-41</sifra>
-        <velicina>41</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110454232</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW TENISICE</naziv>
     <sifra>2019_13_PLAVA</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -294518,7 +294455,7 @@
         <velicina>47</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>100617_BLUE1-48</sifra>
@@ -320079,6 +320016,34 @@
     <varijante>
       <varijanta>
         <sifra>4158_GREY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>TENISICE</naziv>
+    <sifra>2008_WHITE</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>21.09</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>21.09</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>26.41</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.41</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-proizvod-8312/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>2008_WHITE</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
