@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-21T06:05:37.565Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-22T06:05:31.331Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>99</brojPohrane>
-    <datumCjenika>21. 12. 2026.</datumCjenika>
+    <brojPohrane>100</brojPohrane>
+    <datumCjenika>22. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -3850,7 +3850,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_WHITE-41</sifra>
@@ -38479,7 +38479,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_HAPPY_B-41</sifra>
@@ -42945,7 +42945,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_BLACKWHT-40</sifra>
@@ -43302,7 +43302,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110713414</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_SILVERWHT-41</sifra>
@@ -43449,7 +43449,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-42</sifra>
@@ -99979,34 +99979,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>Hollyland Hollyland Lark A1 Combo - bežični mikrofon</naziv>
-    <sifra>sm-001429</sifra>
-    <marka>Hollyland</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>69.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>69.99</cijenaZaJedinicuMjere>
-    <barkod>6976068118336</barkod>
-    <eanBarkod>6976068118336</eanBarkod>
-    <baznaCijena>69.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>69.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Mikrofoni</kategorija>
-    <poveznica>https://woolf.hr/hollyland-lark-a1-combo-bezicni-mikrofon-proizvod-12478/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001429</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6976068118336</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>Hollyland Hollyland Lark A1 Duo - bežični mikrofon</naziv>
     <sifra>sm-001436</sifra>
     <marka>Hollyland</marka>
@@ -100115,6 +100087,34 @@
         <boja></boja>
         <barkod>6976068118695</barkod>
         <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>Hollyland Lark A1 Combo - bežični mikrofon</naziv>
+    <sifra>sm-001429</sifra>
+    <marka>Hollyland</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>69.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>69.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>69.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>69.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Mikrofoni</kategorija>
+    <poveznica>https://woolf.hr/hollyland-lark-a1-combo-bezicni-mikrofon-proizvod-12478/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001429</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -100786,34 +100786,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>1100110628244</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>IMPREGNACIJSKI SPREJ 500ML</naziv>
-    <sifra>1190_BEZBOJNI</sifra>
-    <marka>PRESTIGE</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>9.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
-    <barkod>1100110604859</barkod>
-    <eanBarkod>1100110604859</eanBarkod>
-    <baznaCijena>9.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>9.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
-    <poveznica>https://woolf.hr/impregnacijski-sprej-500ml-proizvod-10882/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>1190_BEZBOJNI</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>1100110604859</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -143793,6 +143765,34 @@
   </proizvod>
   <proizvod>
     <naziv>KOŽNE NATIKAČE</naziv>
+    <sifra>905_WHITE</sifra>
+    <marka></marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.59</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.59</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>39.59</baznaCijena>
+    <datumBazneCijene>2026-12-21</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>43.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija></kategorija>
+    <poveznica>https://woolf.hr/kozne-natikace-proizvod-13043/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>905_WHITE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KOŽNE NATIKAČE</naziv>
     <sifra>906_BLACK</sifra>
     <marka>LEON</marka>
     <netoKolicina></netoKolicina>
@@ -163205,7 +163205,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110167026</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_WHITE-39</sifra>
@@ -163576,7 +163576,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110644640</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-42</sifra>
@@ -165179,7 +165179,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110483904</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-37</sifra>
@@ -165207,7 +165207,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110483942</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-41</sifra>
@@ -165221,7 +165221,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110483966</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165326,7 +165326,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-38</sifra>
@@ -165347,7 +165347,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-41</sifra>
@@ -165515,7 +165515,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110529527</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>900_1WHITE-40</sifra>
@@ -165578,7 +165578,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110707635</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-39</sifra>
@@ -165725,7 +165725,7 @@
         <velicina>41</velicina>
         <boja>crvena</boja>
         <barkod>1100110474919</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165914,7 +165914,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166145,7 +166145,7 @@
         <velicina>35</velicina>
         <boja>srebrna</boja>
         <barkod>1100110707598</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-36</sifra>
@@ -166187,7 +166187,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476128</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-42</sifra>
@@ -166264,7 +166264,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110475275</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_WHITE-42</sifra>
@@ -166754,7 +166754,7 @@
         <velicina>38</velicina>
         <boja>zelena</boja>
         <barkod>1100110658586</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_MINT-39</sifra>
@@ -167132,7 +167132,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110709103</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-39</sifra>
@@ -167482,7 +167482,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_N_PERLA-41</sifra>
@@ -167853,7 +167853,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110490070</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167965,7 +167965,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110659194</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_BLACK-40</sifra>
@@ -168035,7 +168035,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110659088</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_PERLA-41</sifra>
@@ -168686,7 +168686,7 @@
         <velicina>40</velicina>
         <boja>crvena</boja>
         <barkod>1100110700520</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>KO2019_RED-41</sifra>
@@ -168931,7 +168931,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110025692</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41blk-38</sifra>
@@ -168945,7 +168945,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110025715</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41blk-40</sifra>
@@ -169001,7 +169001,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110025623</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-38</sifra>
@@ -169022,7 +169022,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110025654</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-41</sifra>
@@ -169085,14 +169085,14 @@
         <velicina>44</velicina>
         <boja>bijela</boja>
         <barkod>1100110473820</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_M_WHITE-45</sifra>
         <velicina>45</velicina>
         <boja>bijela</boja>
         <barkod>1100110473837</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_M_WHITE-46</sifra>
@@ -169134,7 +169134,7 @@
         <velicina>37</velicina>
         <boja>zelena</boja>
         <barkod>1100110371942</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_MINT-38</sifra>
@@ -169155,7 +169155,7 @@
         <velicina>40</velicina>
         <boja>zelena</boja>
         <barkod>1100110371973</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_MINT-41</sifra>
@@ -169225,7 +169225,7 @@
         <velicina>40</velicina>
         <boja>pink</boja>
         <barkod>1100110645531</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-41</sifra>
@@ -169288,14 +169288,14 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645593</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-40</sifra>
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645609</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-41</sifra>
@@ -169372,7 +169372,7 @@
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110473783</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -225442,7 +225442,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PLAME_BLACK-43</sifra>
@@ -255939,6 +255939,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>PRESTIGE CRNI SPREJ ZA  ANTILOP I NUBUK</naziv>
+    <sifra>3038_BLACK1</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>9.99</baznaCijena>
+    <datumBazneCijene>2026-12-21</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>9.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/crni-sprej-za-antilop-i-nubuk-proizvod-13044/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3038_BLACK1-XY</sifra>
+        <velicina></velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>PRESTIGE DEZODORANS ZA OBUĆU MENTOL 100ML</naziv>
     <sifra>3065_NATUR</sifra>
     <marka>PRESTIGE</marka>
@@ -255962,6 +255990,34 @@
         <velicina></velicina>
         <boja>bezbojno</boja>
         <barkod>1100110623133</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PRESTIGE IMPREGNACIJSKI SPREJ  250 ML</naziv>
+    <sifra>3040_AQUA_STOP</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>8.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>8.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>8.99</baznaCijena>
+    <datumBazneCijene>2026-12-21</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>8.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/impregnacijski-sprej-250-ml-proizvod-13045/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3040_AQUA_STOP-XY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -256051,6 +256107,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>PRESTIGE IMPREGNACIJSKI SPREJ 500ML</naziv>
+    <sifra>1190_BEZBOJNI</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod>1100110604859</barkod>
+    <eanBarkod>1100110604859</eanBarkod>
+    <baznaCijena>9.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>9.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/impregnacijski-sprej-500ml-proizvod-10882/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>1190_BEZBOJNI-XY</sifra>
+        <velicina></velicina>
+        <boja>bezbojno</boja>
+        <barkod>1100110604859</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>PRESTIGE KREMA ZA CIPELE 50ML</naziv>
     <sifra>3007_BLACK</sifra>
     <marka>PRESTIGE</marka>
@@ -256084,15 +256168,15 @@
     <marka>PRESTIGE</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>11.99</maloprodajnaCijena>
+    <maloprodajnaCijena>12.99</maloprodajnaCijena>
     <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>11.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>12.99</cijenaZaJedinicuMjere>
     <barkod>1100110596703, 1100110596710, 1100110596727, 1100110596734, 1100110596741, 1100110596758, 1100110596765, 1100110596772, 1100110596789, 1100110596796, 1100110596802, 1100110596819</barkod>
     <eanBarkod>1100110596703, 1100110596710, 1100110596727, 1100110596734, 1100110596741, 1100110596758, 1100110596765, 1100110596772, 1100110596789, 1100110596796, 1100110596802, 1100110596819</eanBarkod>
     <baznaCijena>11.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>11.99</redovnaCijenaPrijeAkcije>
+    <redovnaCijenaPrijeAkcije>12.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Dodaci - Ulošci za cipele</kategorija>
     <poveznica>https://woolf.hr/memory-ulozak-proizvod-10778/</poveznica>
@@ -256102,14 +256186,14 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110596703</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-37</sifra>
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110596710</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-38</sifra>
@@ -256123,56 +256207,56 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110596734</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-40</sifra>
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110596741</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110596758</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110596765</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-43</sifra>
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110596772</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-44</sifra>
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod>1100110596789</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-45</sifra>
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110596796</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-46</sifra>
         <velicina>46</velicina>
         <boja>crna</boja>
         <barkod>1100110596802</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3451_BLACK-47</sifra>
@@ -256346,6 +256430,34 @@
   </proizvod>
   <proizvod>
     <naziv>PRESTIGE RENOVATOR ZA  ANTILOP I NUBUK 250ML</naziv>
+    <sifra>3038_MEDIUM_BROWN1</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>8.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>8.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>8.99</baznaCijena>
+    <datumBazneCijene>2026-12-21</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>8.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/renovator-za-antilop-i-nubuk-250ml-proizvod-13046/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3038_MEDIUM_BROWN1-XY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PRESTIGE RENOVATOR ZA  ANTILOP I NUBUK 250ML</naziv>
     <sifra>3038_NATUR</sifra>
     <marka>PRESTIGE</marka>
     <netoKolicina></netoKolicina>
@@ -256498,6 +256610,34 @@
     <varijante>
       <varijanta>
         <sifra>3000_1_BEZBOJNI-XY</sifra>
+        <velicina></velicina>
+        <boja>bezbojno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>PRESTIGE SPREJ OMEKŠIVAČ ZA KOŽU 0 75 ML</naziv>
+    <sifra>3000_BEZBOJNI</sifra>
+    <marka>PRESTIGE</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>5.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>5.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>5.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>5.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
+    <poveznica>https://woolf.hr/sprej-omeksivac-za-kozu-0-75-ml-proizvod-10776/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>3000_BEZBOJNI-XY</sifra>
         <velicina></velicina>
         <boja>bezbojno</boja>
         <barkod></barkod>
@@ -292257,7 +292397,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110538284</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1BLACK-42</sifra>
@@ -299170,34 +299310,6 @@
     <varijante>
       <varijanta>
         <sifra>6502980_A</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>SPREJ OMEKŠIVAČ ZA KOŽU 0 75 ML</naziv>
-    <sifra>3000_BEZBOJNI</sifra>
-    <marka>PRESTIGE</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>5.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>5.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>5.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>5.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Dodaci - Sprejevi za cipele</kategorija>
-    <poveznica>https://woolf.hr/sprej-omeksivac-za-kozu-0-75-ml-proizvod-10776/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>3000_BEZBOJNI</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>

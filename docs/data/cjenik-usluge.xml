@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="USLUGE" datumVrijeme="2026-12-21T06:05:37.565Z" valuta="EUR">
+<cjenik vrsta="USLUGE" datumVrijeme="2026-12-22T06:05:31.331Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>USLUGE</vrstaCjenika>
-    <brojPohrane>99</brojPohrane>
-    <datumCjenika>21. 12. 2026.</datumCjenika>
+    <brojPohrane>100</brojPohrane>
+    <datumCjenika>22. 12. 2026.</datumCjenika>
   </zaglavlje>
   <usluga>
     <naziv>Dostava – BOX NOW Paketomat</naziv>
