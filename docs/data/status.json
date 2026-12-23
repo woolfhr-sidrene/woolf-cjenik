@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T06:05:31.331Z",
-  "sourceModifiedAt": "2026-12-22T04:15:08.000Z",
-  "googleSourceModifiedAt": "2026-12-22T05:30:17.000Z",
+  "generatedAt": "2026-12-23T06:05:35.842Z",
+  "sourceModifiedAt": "2026-12-23T04:19:08.000Z",
+  "googleSourceModifiedAt": "2026-12-23T05:30:25.000Z",
   "products": 12545,
   "variants": 18644,
-  "jeftinijeProducts": 1314,
-  "googleOnlyProducts": 11231,
-  "googleOverlapProducts": 1314,
-  "availableVariants": 2947,
-  "unavailableVariants": 15697,
+  "jeftinijeProducts": 1311,
+  "googleOnlyProducts": 11234,
+  "googleOverlapProducts": 1311,
+  "availableVariants": 2931,
+  "unavailableVariants": 15713,
   "missingBarcodes": 13007,
   "productsWithBrand": 12365,
   "productsWithoutBrand": 180,
@@ -16,5 +16,5 @@
   "usluge": 11,
   "uslugeHash": "f284e3c74ed5bd2302466ab5f1ab7017e3322e2a",
   "uslugeIzvor": "cPanel",
-  "uslugeProcitano": "2026-12-22T06:20:13+01:00"
+  "uslugeProcitano": "2026-12-23T06:20:14+01:00"
 }

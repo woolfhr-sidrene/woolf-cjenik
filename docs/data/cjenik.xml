@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-22T06:05:31.331Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-23T06:05:35.842Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>100</brojPohrane>
-    <datumCjenika>22. 12. 2026.</datumCjenika>
+    <brojPohrane>101</brojPohrane>
+    <datumCjenika>23. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -132,8 +132,8 @@
     <maloprodajnaCijena>129.00</maloprodajnaCijena>
     <posebanOblikProdaje>NE</posebanOblikProdaje>
     <cijenaZaJedinicuMjere>129.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
+    <barkod>6971669788346</barkod>
+    <eanBarkod>6971669788346</eanBarkod>
     <baznaCijena>129.00</baznaCijena>
     <datumBazneCijene>2026-12-17</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
@@ -146,7 +146,7 @@
         <sifra>sm-001603</sifra>
         <velicina></velicina>
         <boja></boja>
-        <barkod></barkod>
+        <barkod>6971669788346</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -160,8 +160,8 @@
     <maloprodajnaCijena>279.00</maloprodajnaCijena>
     <posebanOblikProdaje>NE</posebanOblikProdaje>
     <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
+    <barkod>6971669789084</barkod>
+    <eanBarkod>6971669789084</eanBarkod>
     <baznaCijena>279.00</baznaCijena>
     <datumBazneCijene>2026-12-17</datumBazneCijene>
     <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
@@ -174,7 +174,7 @@
         <sifra>sm-001604</sifra>
         <velicina></velicina>
         <boja></boja>
-        <barkod></barkod>
+        <barkod>6971669789084</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -3836,7 +3836,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_WHITE-39</sifra>
@@ -38395,7 +38395,7 @@
         <velicina>37</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_BROWN-38</sifra>
@@ -38794,7 +38794,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_WHITE-38</sifra>
@@ -116191,34 +116191,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY Originalna glava za Jimmy H8 Upgraded / JV63</naziv>
-    <sifra>sm-001174</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>39.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>39.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>39.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/originalna-glava-za-jimmy-h8-upgraded-jv63-proizvod-12611/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001174</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>JIMMY Originalna glava za Jimmy JV85</naziv>
     <sifra>sm-000386</sifra>
     <marka>JIMMY</marka>
@@ -116239,34 +116211,6 @@
     <varijante>
       <varijanta>
         <sifra>sm-000386</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>1264</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>JIMMY Originalna glava za Jimmy JV85 Pro i H9 Pro</naziv>
-    <sifra>sm-000385</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>39.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>39.99</cijenaZaJedinicuMjere>
-    <barkod>1264</barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>39.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/originalna-glava-za-jimmy-jv85-pro-i-h9-pro-proizvod-12503/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-000385</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod>1264</barkod>
@@ -122386,34 +122330,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>KingSmith KingSmith Masažer za vrat i ramena</naziv>
-    <sifra>sm-001260</sifra>
-    <marka>KingSmith</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>99.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>99.99</cijenaZaJedinicuMjere>
-    <barkod>6405168220262</barkod>
-    <eanBarkod>6405168220262</eanBarkod>
-    <baznaCijena>99.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>99.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI</kategorija>
-    <poveznica>https://woolf.hr/kingsmith-masazer-za-vrat-i-ramena-proizvod-12599/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001260</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6405168220262</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>KingSmith KingSmith multifunkcionalna klupa za vježbu - ultimate model</naziv>
     <sifra>sm-001290</sifra>
     <marka>KingSmith</marka>
@@ -122662,6 +122578,34 @@
         <boja></boja>
         <barkod>6970492714744</barkod>
         <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KingSmith Masažer za vrat i ramena</naziv>
+    <sifra>sm-001260</sifra>
+    <marka>KingSmith</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>99.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>99.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>99.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>99.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI</kategorija>
+    <poveznica>https://woolf.hr/kingsmith-masazer-za-vrat-i-ramena-proizvod-12599/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001260</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163548,7 +163492,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110644602</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_WHITE-38</sifra>
@@ -165333,7 +165277,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-39</sifra>
@@ -166166,7 +166110,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476098</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-39</sifra>
@@ -166187,7 +166131,7 @@
         <velicina>41</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476128</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-42</sifra>
@@ -166943,7 +166887,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110658647</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_WHITE-39</sifra>
@@ -169281,7 +169225,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645586</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_SILVER-39</sifra>
@@ -223447,7 +223391,7 @@
         <velicina>31</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP1372025_BLUE-32</sifra>
@@ -238544,6 +238488,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>Originalna glava za Jimmy H8 Upgraded / JV63</naziv>
+    <sifra>sm-001174</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>39.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/originalna-glava-za-jimmy-h8-upgraded-jv63-proizvod-12611/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001174</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>Originalna glava za Jimmy H9 Flex / H10 Flex / H10 Pro</naziv>
     <sifra>sm-001139</sifra>
     <marka>JIMMY</marka>
@@ -238564,6 +238536,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-001139</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>Originalna glava za Jimmy JV85 Pro i H9 Pro</naziv>
+    <sifra>sm-000385</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>39.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>39.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/originalna-glava-za-jimmy-jv85-pro-i-h9-pro-proizvod-12503/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-000385</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -292015,9 +292015,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110538789, 1100110538796, 1100110538802, 1100110538819, 1100110538826, 1100110538833, 1100110716231</barkod>
     <eanBarkod>1100110538789, 1100110538796, 1100110538802, 1100110538819, 1100110538826, 1100110538833, 1100110716231</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -292085,9 +292085,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110538925, 1100110538932, 1100110538949, 1100110538956, 1100110538963, 1100110538970, 1100110716248</barkod>
     <eanBarkod>1100110538925, 1100110538932, 1100110538949, 1100110538956, 1100110538963, 1100110538970, 1100110716248</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -292155,9 +292155,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110538857, 1100110538864, 1100110538871, 1100110538888, 1100110538895, 1100110538901, 1100110706997</barkod>
     <eanBarkod>1100110538857, 1100110538864, 1100110538871, 1100110538888, 1100110538895, 1100110538901, 1100110706997</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -292225,9 +292225,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110538369, 1100110538376, 1100110538383, 1100110538390, 1100110538406, 1100110538413</barkod>
     <eanBarkod>1100110538369, 1100110538376, 1100110538383, 1100110538390, 1100110538406, 1100110538413</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292288,9 +292288,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110538420, 1100110538437, 1100110538444, 1100110538451, 1100110538468, 1100110538475</barkod>
     <eanBarkod>1100110538420, 1100110538437, 1100110538444, 1100110538451, 1100110538468, 1100110538475</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292351,9 +292351,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110538246, 1100110538253, 1100110538260, 1100110538277, 1100110538284, 1100110538291</barkod>
     <eanBarkod>1100110538246, 1100110538253, 1100110538260, 1100110538277, 1100110538284, 1100110538291</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292369,7 +292369,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110538246</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1352_1BLACK-38</sifra>
@@ -292414,9 +292414,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110716972, 1100110538307, 1100110538314, 1100110538321, 1100110538338, 1100110538345, 1100110538352</barkod>
     <eanBarkod>1100110716972, 1100110538307, 1100110538314, 1100110538321, 1100110538338, 1100110538345, 1100110538352</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292554,9 +292554,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110538048, 1100110538055, 1100110538062, 1100110538079, 1100110538086, 1100110538093, 1100110538109</barkod>
     <eanBarkod>1100110538048, 1100110538055, 1100110538062, 1100110538079, 1100110538086, 1100110538093, 1100110538109</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292624,9 +292624,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110537973, 1100110537980, 1100110537997, 1100110538000, 1100110538017, 1100110538024, 1100110538031</barkod>
     <eanBarkod>1100110537973, 1100110537980, 1100110537997, 1100110538000, 1100110538017, 1100110538024, 1100110538031</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292642,7 +292642,7 @@
         <velicina>36</velicina>
         <boja>plava</boja>
         <barkod>1100110537973</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_NAVY-37</sifra>
@@ -292694,9 +292694,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
+    <maloprodajnaCijena>25.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>25.99</cijenaZaJedinicuMjere>
     <barkod>1100110538116, 1100110538123, 1100110538130, 1100110538147, 1100110538154, 1100110538161, 1100110538178</barkod>
     <eanBarkod>1100110538116, 1100110538123, 1100110538130, 1100110538147, 1100110538154, 1100110538161, 1100110538178</eanBarkod>
     <baznaCijena>28.99</baznaCijena>
@@ -292764,9 +292764,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110477033, 1100110477040, 1100110477057, 1100110477064, 1100110477071, 1100110477088</barkod>
     <eanBarkod>1100110477033, 1100110477040, 1100110477057, 1100110477064, 1100110477071, 1100110477088</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -292827,9 +292827,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110569196, 1100110569202, 1100110569219, 1100110569226, 1100110569233, 1100110569240</barkod>
     <eanBarkod>1100110569196, 1100110569202, 1100110569219, 1100110569226, 1100110569233, 1100110569240</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -292890,9 +292890,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod>1100110546227, 1100110546234, 1100110546241, 1100110546258, 1100110546265, 1100110546272</barkod>
     <eanBarkod>1100110546227, 1100110546234, 1100110546241, 1100110546258, 1100110546265, 1100110546272</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -293016,9 +293016,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod>1100110546166, 1100110546173, 1100110546180, 1100110546197, 1100110546203, 1100110546210</barkod>
     <eanBarkod>1100110546166, 1100110546173, 1100110546180, 1100110546197, 1100110546203, 1100110546210</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -293079,9 +293079,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>28.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
     <barkod>1100110538727, 1100110538734, 1100110538741, 1100110538758, 1100110538765, 1100110538772</barkod>
     <eanBarkod>1100110538727, 1100110538734, 1100110538741, 1100110538758, 1100110538765, 1100110538772</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -293142,9 +293142,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>26.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
     <barkod>1100110546135, 1100110546142, 1100110546159</barkod>
     <eanBarkod>1100110546135, 1100110546142, 1100110546159</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -293205,9 +293205,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>29.99</maloprodajnaCijena>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>29.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod>1100110709202, 1100110709219, 1100110709226, 1100110709233, 1100110709240, 1100110709257</barkod>
     <eanBarkod>1100110709202, 1100110709219, 1100110709226, 1100110709233, 1100110709240, 1100110709257</eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -293338,9 +293338,9 @@
     <marka>SANITAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>28.99</maloprodajnaCijena>
+    <maloprodajnaCijena>27.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>28.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>27.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>32.99</baznaCijena>
@@ -296877,7 +296877,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>117_BLACK-40</sifra>
