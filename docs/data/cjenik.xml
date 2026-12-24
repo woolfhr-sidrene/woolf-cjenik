@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-23T06:05:35.842Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-24T06:05:32.680Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>101</brojPohrane>
-    <datumCjenika>23. 12. 2026.</datumCjenika>
+    <brojPohrane>102</brojPohrane>
+    <datumCjenika>24. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -3696,7 +3696,7 @@
         <velicina>40</velicina>
         <boja>novine</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_NEWS-41</sifra>
@@ -3843,7 +3843,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_WHITE-40</sifra>
@@ -3857,7 +3857,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_WHITE-42</sifra>
@@ -38409,7 +38409,7 @@
         <velicina>39</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_BROWN-40</sifra>
@@ -42126,76 +42126,6 @@
         <velicina>42</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
-    <sifra>A01_GREEN_N</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>54.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>54.99</cijenaZaJedinicuMjere>
-    <barkod>1100110237583, 1100110237590, 1100110237606, 1100110237613, 1100110237620, 1100110237637, 1100110237644</barkod>
-    <eanBarkod>1100110237583, 1100110237590, 1100110237606, 1100110237613, 1100110237620, 1100110237637, 1100110237644</eanBarkod>
-    <baznaCijena>59.59</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>59.59</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-4751/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>A01_GREEN_N-36</sifra>
-        <velicina>36</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237583</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-37</sifra>
-        <velicina>37</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237590</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-38</sifra>
-        <velicina>38</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237606</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-39</sifra>
-        <velicina>39</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237613</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-40</sifra>
-        <velicina>40</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237620</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-41</sifra>
-        <velicina>41</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237637</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>A01_GREEN_N-42</sifra>
-        <velicina>42</velicina>
-        <boja>zelena</boja>
-        <barkod>1100110237644</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -71526,7 +71456,7 @@
         <velicina>42</velicina>
         <boja>siva</boja>
         <barkod>1100110667205</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -127721,6 +127651,34 @@
   </proizvod>
   <proizvod>
     <naziv>KLOMPE S JASTUKOM</naziv>
+    <sifra>A01_GREEN_N</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>54.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>54.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>59.59</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>59.59</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-4751/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>A01_GREEN_N</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KLOMPE S JASTUKOM</naziv>
     <sifra>A01_FLOWER_SN</sifra>
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
@@ -162876,7 +162834,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110558770</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1024_BLACK-39</sifra>
@@ -164675,7 +164633,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110206244</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165144,7 +165102,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110483935</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-40</sifra>
@@ -165529,7 +165487,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110707642</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-40</sifra>
@@ -165732,7 +165690,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110709011</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166642,7 +166600,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110658715</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_BLACK-40</sifra>
@@ -166775,7 +166733,7 @@
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110665317</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_PERLA-41</sifra>
@@ -167062,7 +167020,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod>1100110709080</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-37</sifra>
@@ -167489,7 +167447,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod>1100110507747</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_WHITE-39</sifra>
@@ -169029,7 +168987,7 @@
         <velicina>44</velicina>
         <boja>bijela</boja>
         <barkod>1100110473820</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_M_WHITE-45</sifra>
@@ -169141,7 +169099,7 @@
         <velicina>36</velicina>
         <boja>pink</boja>
         <barkod>1100110645494</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_N_PERLA-37</sifra>
@@ -169834,7 +169792,7 @@
         <velicina>39</velicina>
         <boja>sareno</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>154030_STYLE-40</sifra>
@@ -178094,7 +178052,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110713711</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -178150,7 +178108,7 @@
         <velicina>40</velicina>
         <boja>siva</boja>
         <barkod>1100110716705</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>A66_GREY-41</sifra>
@@ -228949,7 +228907,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>72358_BLACK-42</sifra>
@@ -292474,7 +292432,7 @@
         <velicina>42</velicina>
         <boja>plava</boja>
         <barkod>1100110538352</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292614,7 +292572,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110538109</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292649,7 +292607,7 @@
         <velicina>37</velicina>
         <boja>plava</boja>
         <barkod>1100110537980</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_NAVY-38</sifra>
@@ -294546,7 +294504,7 @@
         <velicina>40</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>100617_BLUE1-41</sifra>
@@ -294595,7 +294553,7 @@
         <velicina>47</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>100617_BLUE1-48</sifra>
