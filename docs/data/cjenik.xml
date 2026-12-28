@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-27T06:05:45.352Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-28T06:05:33.184Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>105</brojPohrane>
-    <datumCjenika>27. 12. 2026.</datumCjenika>
+    <brojPohrane>106</brojPohrane>
+    <datumCjenika>28. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -43344,7 +43344,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-37</sifra>
@@ -44435,6 +44435,76 @@
         <sifra>KOA05_1_WHITE-42</sifra>
         <velicina>42</velicina>
         <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
+    <sifra>KOA05_C_BLACK</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>54.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-11459/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-36</sifra>
+        <velicina>36</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-37</sifra>
+        <velicina>37</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-38</sifra>
+        <velicina>38</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-39</sifra>
+        <velicina>39</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-40</sifra>
+        <velicina>40</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-41</sifra>
+        <velicina>41</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>KOA05_C_BLACK-42</sifra>
+        <velicina>42</velicina>
+        <boja>crna</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
@@ -50442,7 +50512,7 @@
         <velicina>34-36</velicina>
         <boja>siva</boja>
         <barkod>1100110635006</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>CHE241U305_03-36/38</sifra>
@@ -53011,7 +53081,7 @@
         <velicina>36</velicina>
         <boja>crna</boja>
         <barkod>1100110675637</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>CHF251F105_01_BLACK-37</sifra>
@@ -71491,7 +71561,7 @@
         <velicina>37</velicina>
         <boja>zelena</boja>
         <barkod>1100110667502</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREEN-38</sifra>
@@ -124389,34 +124459,6 @@
   </proizvod>
   <proizvod>
     <naziv>KLOMPE S JASTUKOM</naziv>
-    <sifra>KOA05_C_BLACK</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>44.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>54.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-11459/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>KOA05_C_BLACK</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>KLOMPE S JASTUKOM</naziv>
     <sifra>KOA05_BLACK</sifra>
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
@@ -148021,6 +148063,34 @@
   </proizvod>
   <proizvod>
     <naziv>KUĆNE PAPUČE</naziv>
+    <sifra>90301_BLUE</sifra>
+    <marka></marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>17.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>17.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>15.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>20.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Muško - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/kucne-papuce-proizvod-12958/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>90301_BLUE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KUĆNE PAPUČE</naziv>
     <sifra>WLFP83_BLACK</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -161489,69 +161559,6 @@
   </proizvod>
   <proizvod>
     <naziv>LE SOFT KUĆNE PAPUČE</naziv>
-    <sifra>90301_BLUE</sifra>
-    <marka>LE SOFT</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>17.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>17.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>15.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>20.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Muško - Obuća - Papuče</kategorija>
-    <poveznica>https://woolf.hr/kucne-papuce-proizvod-12958/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>90301_BLUE-41</sifra>
-        <velicina>41</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>90301_BLUE-42</sifra>
-        <velicina>42</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>90301_BLUE-43</sifra>
-        <velicina>43</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>90301_BLUE-44</sifra>
-        <velicina>44</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>90301_BLUE-45</sifra>
-        <velicina>45</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>90301_BLUE-46</sifra>
-        <velicina>46</velicina>
-        <boja>plava</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>LE SOFT KUĆNE PAPUČE</naziv>
     <sifra>430352_BORDO</sifra>
     <marka>LE SOFT</marka>
     <netoKolicina></netoKolicina>
@@ -161770,7 +161777,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110707581</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163002,7 +163009,7 @@
         <velicina>38</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658210</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_N_PERLA-39</sifra>
@@ -167195,7 +167202,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110658470</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3300_N_WHITE-41</sifra>
@@ -168007,7 +168014,7 @@
         <velicina>38</velicina>
         <boja>crvena</boja>
         <barkod>1100110700827</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>KO154_RED_W-39</sifra>
@@ -169211,7 +169218,7 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110473752</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-44</sifra>
@@ -227493,7 +227500,7 @@
         <velicina>42</velicina>
         <boja>siva</boja>
         <barkod>1100110684660</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -228970,7 +228977,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110530462</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NIF2357_BLACK-43</sifra>
@@ -231019,63 +231026,63 @@
       <varijanta>
         <sifra>3502053_NAVY-22</sifra>
         <velicina>22</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465610</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-23</sifra>
         <velicina>23</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465627</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-24</sifra>
         <velicina>24</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465634</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-25</sifra>
         <velicina>25</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465641</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-26</sifra>
         <velicina>26</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465658</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-27</sifra>
         <velicina>27</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465665</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-28</sifra>
         <velicina>28</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465672</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-29</sifra>
         <velicina>29</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465689</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3502053_NAVY-30</sifra>
         <velicina>30</velicina>
-        <boja>ljubicasta]]&gt;&lt;![CDATA[plava</boja>
+        <boja>ljubicasta</boja>
         <barkod>1100110465696</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -231103,56 +231110,56 @@
       <varijanta>
         <sifra>WLFP53_NAVY-22</sifra>
         <velicina>22</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449504</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-23</sifra>
         <velicina>23</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449511</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-24</sifra>
         <velicina>24</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449528</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-25</sifra>
         <velicina>25</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449535</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-26</sifra>
         <velicina>26</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449542</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-27</sifra>
         <velicina>27</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449559</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-28</sifra>
         <velicina>28</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449566</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP53_NAVY-29</sifra>
         <velicina>29</velicina>
-        <boja>pink]]&gt;&lt;![CDATA[plava</boja>
+        <boja>pink</boja>
         <barkod>1100110449573</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
