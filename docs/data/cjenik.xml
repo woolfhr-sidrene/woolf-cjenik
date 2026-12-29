@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-28T06:05:33.184Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-29T06:05:29.224Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>106</brojPohrane>
-    <datumCjenika>28. 12. 2026.</datumCjenika>
+    <brojPohrane>107</brojPohrane>
+    <datumCjenika>29. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -315,34 +315,6 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6971669785017</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>70mai 70mai Dash Cam Pro Plus A500S + RC06 stražnja kamera - set</naziv>
-    <sifra>sm-000425</sifra>
-    <marka>70mai</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>149.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
-    <barkod>6971669780913</barkod>
-    <eanBarkod>6971669780913</eanBarkod>
-    <baznaCijena>149.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
-    <poveznica>https://woolf.hr/70mai-dash-cam-pro-plus-a500s-rc06-straznja-kamera-set-proizvod-12560/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-000425</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6971669780913</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -956,6 +928,34 @@
     <varijante>
       <varijanta>
         <sifra>sm-001096</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>70mai Dash Cam Pro Plus A500S + RC06 stražnja kamera - set</naziv>
+    <sifra>sm-000425</sifra>
+    <marka>70mai</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>149.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>149.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
+    <poveznica>https://woolf.hr/70mai-dash-cam-pro-plus-a500s-rc06-straznja-kamera-set-proizvod-12560/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-000425</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -3787,7 +3787,7 @@
         <velicina>42</velicina>
         <boja>crvena</boja>
         <barkod>1100110701084</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_RED-43</sifra>
@@ -38416,7 +38416,7 @@
         <velicina>40</velicina>
         <boja>smeda</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M2026_BROWN-41</sifra>
@@ -43457,76 +43457,6 @@
         <boja>bijela</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>BIANCOMOLINA KLOMPE S JASTUKOM</naziv>
-    <sifra>KOA01_BLACK_CP</sifra>
-    <marka>BIANCOMOLINA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>44.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
-    <barkod>1100110594075, 1100110594082, 1100110594099, 1100110594105, 1100110594112, 1100110594129, 1100110594136</barkod>
-    <eanBarkod>1100110594075, 1100110594082, 1100110594099, 1100110594105, 1100110594112, 1100110594129, 1100110594136</eanBarkod>
-    <baznaCijena>54.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-10738/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-36</sifra>
-        <velicina>36</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594075</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-37</sifra>
-        <velicina>37</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594082</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-38</sifra>
-        <velicina>38</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594099</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-39</sifra>
-        <velicina>39</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594105</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-40</sifra>
-        <velicina>40</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594112</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-41</sifra>
-        <velicina>41</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594129</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>KOA01_BLACK_CP-42</sifra>
-        <velicina>42</velicina>
-        <boja>crna</boja>
-        <barkod>1100110594136</barkod>
-        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -115379,7 +115309,7 @@
     <datumBazneCijene>2026-09-10</datumBazneCijene>
     <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>449.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
+    <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
     <poveznica>https://woolf.hr/jimmy-h11-pro-bezicni-usisivac-proizvod-12527/</poveznica>
     <varijante>
@@ -115388,7 +115318,7 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6946499314911</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -124982,6 +124912,34 @@
     <varijante>
       <varijanta>
         <sifra>KOA01_2BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KLOMPE S JASTUKOM</naziv>
+    <sifra>KOA01_BLACK_CP</sifra>
+    <marka>BIANCOMOLINA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>54.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/klompe-s-jastukom-proizvod-10738/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>KOA01_BLACK_CP</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -161777,7 +161735,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110707581</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -161805,7 +161763,7 @@
         <velicina>36</velicina>
         <boja>srebrna</boja>
         <barkod>1100110674487</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_PERLA-37</sifra>
@@ -162358,7 +162316,7 @@
         <velicina>48</velicina>
         <boja>crna</boja>
         <barkod>1100110701794</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -163065,7 +163023,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110167019</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>3200_WHITE-38</sifra>
@@ -163366,7 +163324,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110644565</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>6000_1_BLACK-41</sifra>
@@ -165326,7 +165284,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110507716</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -165445,7 +165403,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110707635</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-39</sifra>
@@ -169218,7 +169176,7 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110473752</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-44</sifra>
@@ -225309,7 +225267,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PLAME_BLACK-43</sifra>
@@ -226646,7 +226604,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>0319_BLACK-41</sifra>
@@ -228977,7 +228935,7 @@
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110530462</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NIF2357_BLACK-43</sifra>
@@ -292663,7 +292621,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110538154</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_WHITE-41</sifra>
@@ -388372,6 +388330,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>Yesoul T3 Plus - traka za hodanje i trčanje</naziv>
+    <sifra>sm-001420</sifra>
+    <marka>YESOUL</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>799.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>999.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>999.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
+    <poveznica>https://woolf.hr/yesoul-t3-plus-traka-za-hodanje-i-trcanje-proizvod-12579/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001420</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>YESOUL YESOUL A1 pametni sobni bicikl - crni</naziv>
     <sifra>sm-001323</sifra>
     <marka>YESOUL</marka>
@@ -388540,34 +388526,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>YESOUL Yesoul T3 Plus - traka za hodanje i trčanje</naziv>
-    <sifra>sm-001420</sifra>
-    <marka>YESOUL</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>799.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
-    <barkod>6971300262709</barkod>
-    <eanBarkod>6971300262709</eanBarkod>
-    <baznaCijena>999.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>999.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
-    <poveznica>https://woolf.hr/yesoul-t3-plus-traka-za-hodanje-i-trcanje-proizvod-12579/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001420</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6971300262709</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>YESOUL Yesoul T3 Pro - traka za hodanje i trčanje</naziv>
     <sifra>sm-001447</sifra>
     <marka>YESOUL</marka>
@@ -388610,7 +388568,7 @@
     <datumBazneCijene>2026-09-10</datumBazneCijene>
     <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
+    <dostupnost>Nedostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
     <poveznica>https://woolf.hr/yesoul-w2-pro-traka-za-hodanje-proizvod-12710/</poveznica>
     <varijante>
@@ -388619,7 +388577,7 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6971300262747</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
