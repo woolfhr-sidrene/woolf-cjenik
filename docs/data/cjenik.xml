@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-29T06:05:29.224Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-30T06:05:38.013Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>107</brojPohrane>
-    <datumCjenika>29. 12. 2026.</datumCjenika>
+    <brojPohrane>108</brojPohrane>
+    <datumCjenika>30. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -38425,13 +38425,6 @@
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
-      <varijanta>
-        <sifra>M2026_BROWN-42</sifra>
-        <velicina>42</velicina>
-        <boja>smeda</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
     </varijante>
   </proizvod>
   <proizvod>
@@ -39025,7 +39018,7 @@
         <velicina>38</velicina>
         <boja>crvena</boja>
         <barkod>1100110709974</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>M189_RED-39</sifra>
@@ -42556,9 +42549,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>56.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110683090, 1100110683106, 1100110683113, 1100110683120, 1100110683137, 1100110683144, 1100110683151</barkod>
     <eanBarkod>1100110683090, 1100110683106, 1100110683113, 1100110683120, 1100110683137, 1100110683144, 1100110683151</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -42626,9 +42619,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>56.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110697080, 1100110697097, 1100110697103, 1100110697110, 1100110697127, 1100110697134, 1100110697141</barkod>
     <eanBarkod>1100110697080, 1100110697097, 1100110697103, 1100110697110, 1100110697127, 1100110697134, 1100110697141</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -42696,9 +42689,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110527226, 1100110527233, 1100110527240, 1100110527257, 1100110527264, 1100110527271, 1100110527288</barkod>
     <eanBarkod>1100110527226, 1100110527233, 1100110527240, 1100110527257, 1100110527264, 1100110527271, 1100110527288</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -42766,9 +42759,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>56.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110707741, 1100110707758, 1100110707765, 1100110707772, 1100110707789, 1100110707796, 1100110707802</barkod>
     <eanBarkod>1100110707741, 1100110707758, 1100110707765, 1100110707772, 1100110707789, 1100110707796, 1100110707802</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -42836,9 +42829,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -42906,9 +42899,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>64.99</baznaCijena>
@@ -42976,9 +42969,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>56.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>56.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -43046,9 +43039,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>64.99</baznaCijena>
@@ -43116,9 +43109,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110534774, 1100110534781, 1100110534798, 1100110534804, 1100110534811, 1100110534828, 1100110534835</barkod>
     <eanBarkod>1100110534774, 1100110534781, 1100110534798, 1100110534804, 1100110534811, 1100110534828, 1100110534835</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -43186,9 +43179,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod>1100110713377, 1100110713384, 1100110713391, 1100110713414, 1100110713421, 1100110713438</barkod>
     <eanBarkod>1100110713377, 1100110713384, 1100110713391, 1100110713414, 1100110713421, 1100110713438</eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -43256,9 +43249,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>64.99</baznaCijena>
@@ -43326,9 +43319,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>57.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>57.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -43358,7 +43351,7 @@
         <velicina>38</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-39</sifra>
@@ -43396,9 +43389,9 @@
     <marka>BIANCOMOLINA</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>58.99</maloprodajnaCijena>
+    <maloprodajnaCijena>52.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>58.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>52.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>62.99</baznaCijena>
@@ -67681,34 +67674,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>DEKA S IGRAČKOM</naziv>
-    <sifra>WLFP0447_PURPLE</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>9.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>19.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
-    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11064/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP0447_PURPLE</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>DISNEY SANDALE LITTLE MERMAID</naziv>
     <sifra>WLFP203_PURPLE</sifra>
     <marka>DISNEY</marka>
@@ -78666,7 +78631,7 @@
         <velicina>41</velicina>
         <boja>crna]]&gt;&lt;![CDATA[cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>15159_BLACK-42</sifra>
@@ -114791,26 +114756,54 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY BX7 PRO ručni UV usisivač - sivi</naziv>
-    <sifra>sm-001022</sifra>
+    <naziv>JIMMY BX7 Pro MAX ručni UV usisivač - sivi</naziv>
+    <sifra>sm-001328</sifra>
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>169.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>169.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
-    <baznaCijena>149.00</baznaCijena>
+    <baznaCijena>169.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>169.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/jimmy-bx7-pro-rucni-uv-usisivac-sivi-proizvod-12587/</poveznica>
+    <poveznica>https://woolf.hr/jimmy-bx7-pro-max-rucni-uv-usisivac-sivi-proizvod-12618/</poveznica>
     <varijante>
       <varijanta>
-        <sifra>sm-001022</sifra>
+        <sifra>sm-001328</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>JIMMY BX8 Pro ručni UV usisiva</naziv>
+    <sifra>sm-001504</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>179.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>179.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>179.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>179.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/jimmy-bx8-pro-rucni-uv-usisivac-proizvod-12801/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001504</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -115015,34 +115008,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY JIMMY BX7 Pro MAX ručni UV usisivač - sivi</naziv>
-    <sifra>sm-001328</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>169.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>169.00</cijenaZaJedinicuMjere>
-    <barkod>6946499314416</barkod>
-    <eanBarkod>6946499314416</eanBarkod>
-    <baznaCijena>169.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>169.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/jimmy-bx7-pro-max-rucni-uv-usisivac-sivi-proizvod-12618/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001328</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6946499314416</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>JIMMY JIMMY BX7 PRO ručni UV usisivač - plavi</naziv>
     <sifra>sm-000787</sifra>
     <marka>JIMMY</marka>
@@ -115071,29 +115036,29 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY JIMMY BX8 Pro ručni UV usisivač</naziv>
-    <sifra>sm-001504</sifra>
+    <naziv>JIMMY JIMMY BX7 PRO ručni UV usisivač - sivi</naziv>
+    <sifra>sm-001022</sifra>
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>179.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>179.00</cijenaZaJedinicuMjere>
-    <barkod>6946499317646</barkod>
-    <eanBarkod>6946499317646</eanBarkod>
-    <baznaCijena>179.00</baznaCijena>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <barkod>6946499311330</barkod>
+    <eanBarkod>6946499311330</eanBarkod>
+    <baznaCijena>149.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>179.00</redovnaCijenaPrijeAkcije>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/jimmy-bx8-pro-rucni-uv-usisivac-proizvod-12801/</poveznica>
+    <poveznica>https://woolf.hr/jimmy-bx7-pro-rucni-uv-usisivac-sivi-proizvod-12587/</poveznica>
     <varijante>
       <varijanta>
-        <sifra>sm-001504</sifra>
+        <sifra>sm-001022</sifra>
         <velicina></velicina>
         <boja></boja>
-        <barkod>6946499317646</barkod>
+        <barkod>6946499311330</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -115491,34 +115456,6 @@
     </varijante>
   </proizvod>
   <proizvod>
-    <naziv>JIMMY JIMMY Matrix M9 Pro - modularni sustav za pročišćavanje vode</naziv>
-    <sifra>sm-001505</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>299.00</cijenaZaJedinicuMjere>
-    <barkod>6946499317219</barkod>
-    <eanBarkod>6946499317219</eanBarkod>
-    <baznaCijena>399.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Kućna pomagala</kategorija>
-    <poveznica>https://woolf.hr/jimmy-matrix-m9-pro-modularni-sustav-za-prociscavanje-vode-proizvod-12831/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-001505</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod>6946499317219</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
     <naziv>JIMMY JIMMY Matrix S9 modul - za gaziranje vode</naziv>
     <sifra>sm-001508</sifra>
     <marka>JIMMY</marka>
@@ -115855,6 +115792,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>JIMMY Matrix M9 Pro - modularni sustav za pročišćavanje vode</naziv>
+    <sifra>sm-001505</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>299.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>299.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>399.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Kućna pomagala</kategorija>
+    <poveznica>https://woolf.hr/jimmy-matrix-m9-pro-modularni-sustav-za-prociscavanje-vode-proizvod-12831/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-001505</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>JIMMY Originalna baterija za JIMMY H8 bežični usisivač</naziv>
     <sifra>sm-000455</sifra>
     <marka>JIMMY</marka>
@@ -115934,6 +115899,34 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>6946499384815</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>JIMMY Originalna baterija za JIMMY H9 Pro bežični usisivač</naziv>
+    <sifra>sm-000459</sifra>
+    <marka>JIMMY</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>79.50</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>79.50</cijenaZaJedinicuMjere>
+    <barkod>6946499383511</barkod>
+    <eanBarkod>6946499383511</eanBarkod>
+    <baznaCijena>79.50</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>79.50</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
+    <poveznica>https://woolf.hr/originalna-baterija-za-jimmy-h9-pro-bezicni-usisivac-proizvod-12615/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>sm-000459</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod>6946499383511</barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -122521,6 +122514,34 @@
         <velicina></velicina>
         <boja></boja>
         <barkod>1100110684370</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>KINGSMITH TRAKA ZA HODANJE   WalkingPad R3 Justwalk</naziv>
+    <sifra>001364</sifra>
+    <marka>KINGSMITH</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>449.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>649.00</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>649.00</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
+    <poveznica>https://woolf.hr/traka-za-hodanje-walkingpad-r3-proizvod-12166/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>001364-XY</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -161546,7 +161567,7 @@
         <velicina>37</velicina>
         <boja>bordo</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>430352_BORDO-38</sifra>
@@ -161987,7 +162008,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod>1100110683304</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300M_WHITE-43</sifra>
@@ -162039,14 +162060,14 @@
     <marka>LEON</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>51.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>51.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>42.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>42.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>51.99</baznaCijena>
     <datumBazneCijene>2026-12-03</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>51.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
@@ -162109,14 +162130,14 @@
     <marka>LEON</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>51.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>51.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>42.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>42.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>51.99</baznaCijena>
     <datumBazneCijene>2026-12-03</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>51.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
@@ -162179,9 +162200,9 @@
     <marka>LEON</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <maloprodajnaCijena>42.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>42.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>51.99</baznaCijena>
@@ -162239,7 +162260,7 @@
         <velicina>42</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -164458,14 +164479,14 @@
         <velicina>38</velicina>
         <boja>pink</boja>
         <barkod>1100110309112</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_PERLA-39</sifra>
         <velicina>39</velicina>
         <boja>pink</boja>
         <barkod>1100110309129</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_PERLA-40</sifra>
@@ -164521,7 +164542,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110206190</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_WHITE-38</sifra>
@@ -164542,7 +164563,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110206220</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_WHITE-41</sifra>
@@ -165151,7 +165172,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-38</sifra>
@@ -165165,7 +165186,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-40</sifra>
@@ -165179,7 +165200,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_WHITE-42</sifra>
@@ -165277,7 +165298,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110507709</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>900_1BLACK-42</sifra>
@@ -165396,7 +165417,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110707628</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-38</sifra>
@@ -165732,7 +165753,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_BLACK-41</sifra>
@@ -165788,7 +165809,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110658524</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>912_N_WHITE-40</sifra>
@@ -165998,14 +166019,14 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476104</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-40</sifra>
         <velicina>40</velicina>
         <boja>srebrna</boja>
         <barkod>1100110476111</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>950_PERLA-41</sifra>
@@ -166775,7 +166796,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110658654</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_WHITE-40</sifra>
@@ -166950,7 +166971,7 @@
         <velicina>37</velicina>
         <boja>bijela</boja>
         <barkod>1100110709097</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-38</sifra>
@@ -167230,21 +167251,21 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110398932</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110398949</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_BLACK-42</sifra>
         <velicina>42</velicina>
         <boja>crna</boja>
         <barkod>1100110615978</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -167307,7 +167328,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_N_PERLA-41</sifra>
@@ -167391,7 +167412,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110507778</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4250_WHITE-42</sifra>
@@ -167916,7 +167937,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110659132</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>5002_N_WHITE-40</sifra>
@@ -168784,7 +168805,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110025739</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41blk-42</sifra>
@@ -168840,7 +168861,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110025647</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU_100_36_41wht-40</sifra>
@@ -169134,7 +169155,7 @@
         <velicina>42</velicina>
         <boja>srebrna</boja>
         <barkod>1100110645623</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -169190,7 +169211,7 @@
         <velicina>45</velicina>
         <boja>crna</boja>
         <barkod>1100110473776</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-46</sifra>
@@ -223272,7 +223293,7 @@
         <velicina>31</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>WLFP1372025_BLUE-32</sifra>
@@ -223971,6 +223992,34 @@
         <sifra>WLFP0447_GREY-XY</sifra>
         <velicina></velicina>
         <boja>siva</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NW DEKA S IGRAČKOM</naziv>
+    <sifra>WLFP0447_PURPLE</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>9.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>9.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>19.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>19.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Dječje - Dječji dodaci - Igračke</kategorija>
+    <poveznica>https://woolf.hr/deka-s-igrackom-proizvod-11064/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP0447_PURPLE-XY</sifra>
+        <velicina></velicina>
+        <boja>ljubicasta</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
@@ -238225,34 +238274,6 @@
         <boja>crvena</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>Originalna baterija za JIMMY H9 Pro bežični usisiva</naziv>
-    <sifra>sm-000459</sifra>
-    <marka>JIMMY</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>79.50</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>79.50</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>79.50</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>79.50</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
-    <poveznica>https://woolf.hr/originalna-baterija-za-jimmy-h9-pro-bezicni-usisivac-proizvod-12615/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>sm-000459</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -292558,7 +292579,7 @@
         <velicina>41</velicina>
         <boja>plava</boja>
         <barkod>1100110538024</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1372_NAVY-42</sifra>
@@ -372068,34 +372089,6 @@
     <varijante>
       <varijanta>
         <sifra>001346</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>TRAKA ZA HODANJE   WalkingPad R3 Justwalk</naziv>
-    <sifra>001364</sifra>
-    <marka>KINGSMITH</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>649.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>649.00</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>649.00</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>649.00</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
-    <poveznica>https://woolf.hr/traka-za-hodanje-walkingpad-r3-proizvod-12166/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>001364</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
