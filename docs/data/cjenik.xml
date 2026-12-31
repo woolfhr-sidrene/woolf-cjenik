@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-30T06:05:38.013Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2026-12-31T06:05:30.496Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>108</brojPohrane>
-    <datumCjenika>30. 12. 2026.</datumCjenika>
+    <brojPohrane>109</brojPohrane>
+    <datumCjenika>31. 12. 2026.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -3605,7 +3605,7 @@
         <velicina>38</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_FLOWER-39</sifra>
@@ -3787,7 +3787,7 @@
         <velicina>42</velicina>
         <boja>crvena</boja>
         <barkod>1100110701084</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>BORKUM_RED-43</sifra>
@@ -8173,34 +8173,6 @@
     <varijante>
       <varijanta>
         <sifra>3500_WHITE</sifra>
-        <velicina></velicina>
-        <boja></boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>ANATOMSKE KLOMPE</naziv>
-    <sifra>V263_WHITE</sifra>
-    <marka>LEON</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>37.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>37.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>42.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>42.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Nedostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
-    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-10160/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>V263_WHITE</sifra>
         <velicina></velicina>
         <boja></boja>
         <barkod></barkod>
@@ -43358,7 +43330,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_WHITEG-40</sifra>
@@ -71291,9 +71263,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667144, 1100110667151, 1100110667168, 1100110667175, 1100110667182, 1100110667199, 1100110667205</barkod>
     <eanBarkod>1100110667144, 1100110667151, 1100110667168, 1100110667175, 1100110667182, 1100110667199, 1100110667205</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71323,7 +71295,7 @@
         <velicina>38</velicina>
         <boja>siva</boja>
         <barkod>1100110667168</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_1GREY-39</sifra>
@@ -71337,7 +71309,7 @@
         <velicina>40</velicina>
         <boja>siva</boja>
         <barkod>1100110667182</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_1GREY-41</sifra>
@@ -71361,9 +71333,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667007, 1100110667014, 1100110667021, 1100110667038, 1100110667045, 1100110667052, 1100110667069</barkod>
     <eanBarkod>1100110667007, 1100110667014, 1100110667021, 1100110667038, 1100110667045, 1100110667052, 1100110667069</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71393,7 +71365,7 @@
         <velicina>38</velicina>
         <boja>crna</boja>
         <barkod>1100110667021</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_BLACK-39</sifra>
@@ -71407,14 +71379,14 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110667045</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_BLACK-41</sifra>
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod>1100110667052</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_BLACK-42</sifra>
@@ -71431,9 +71403,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667496, 1100110667502, 1100110667519, 1100110667526, 1100110667533, 1100110667540, 1100110667557</barkod>
     <eanBarkod>1100110667496, 1100110667502, 1100110667519, 1100110667526, 1100110667533, 1100110667540, 1100110667557</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71477,7 +71449,7 @@
         <velicina>40</velicina>
         <boja>zelena</boja>
         <barkod>1100110667533</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREEN-41</sifra>
@@ -71491,7 +71463,7 @@
         <velicina>42</velicina>
         <boja>zelena</boja>
         <barkod>1100110667557</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -71501,9 +71473,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667076, 1100110667083, 1100110667090, 1100110667106, 1100110667113, 1100110667120, 1100110667137</barkod>
     <eanBarkod>1100110667076, 1100110667083, 1100110667090, 1100110667106, 1100110667113, 1100110667120, 1100110667137</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71554,7 +71526,7 @@
         <velicina>41</velicina>
         <boja>siva</boja>
         <barkod>1100110667120</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREY-42</sifra>
@@ -71711,9 +71683,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667359, 1100110667366, 1100110667373, 1100110667380, 1100110667397, 1100110667403, 1100110667410</barkod>
     <eanBarkod>1100110667359, 1100110667366, 1100110667373, 1100110667380, 1100110667397, 1100110667403, 1100110667410</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71736,7 +71708,7 @@
         <velicina>37</velicina>
         <boja>crvena</boja>
         <barkod>1100110667366</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_RED-38</sifra>
@@ -71750,21 +71722,21 @@
         <velicina>39</velicina>
         <boja>crvena</boja>
         <barkod>1100110667380</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_RED-40</sifra>
         <velicina>40</velicina>
         <boja>crvena</boja>
         <barkod>1100110667397</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_RED-41</sifra>
         <velicina>41</velicina>
         <boja>crvena</boja>
         <barkod>1100110667403</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_RED-42</sifra>
@@ -71781,9 +71753,9 @@
     <marka>Dr. Jack</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>16.99</maloprodajnaCijena>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>16.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
     <barkod>1100110667281, 1100110667298, 1100110667304, 1100110667311, 1100110667328, 1100110667335, 1100110667342</barkod>
     <eanBarkod>1100110667281, 1100110667298, 1100110667304, 1100110667311, 1100110667328, 1100110667335, 1100110667342</eanBarkod>
     <baznaCijena>21.99</baznaCijena>
@@ -71834,13 +71806,125 @@
         <velicina>41</velicina>
         <boja>zuta</boja>
         <barkod>1100110667335</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_YELLOW-42</sifra>
         <velicina>42</velicina>
         <boja>zuta</boja>
         <barkod>1100110667342</barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>Dr. Jack ANATOMSKE PAPUČE</naziv>
+    <sifra>JPM_BLUE</sifra>
+    <marka>Dr. Jack</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>23.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>23.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>23.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>23.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Muško - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/anatomske-papuce-proizvod-13052/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>JPM_BLUE-42</sifra>
+        <velicina>42</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM_BLUE-43</sifra>
+        <velicina>43</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM_BLUE-44</sifra>
+        <velicina>44</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM_BLUE-45</sifra>
+        <velicina>45</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM_BLUE-46</sifra>
+        <velicina>46</velicina>
+        <boja>plava</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>Dr. Jack ANATOMSKE PAPUČE</naziv>
+    <sifra>JPM370_BLACK</sifra>
+    <marka>Dr. Jack</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>23.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>23.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>23.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>23.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Muško - Obuća - Papuče</kategorija>
+    <poveznica>https://woolf.hr/anatomske-papuce-proizvod-13051/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>JPM370_BLACK-42</sifra>
+        <velicina>42</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM370_BLACK-43</sifra>
+        <velicina>43</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM370_BLACK-44</sifra>
+        <velicina>44</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM370_BLACK-45</sifra>
+        <velicina>45</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>JPM370_BLACK-46</sifra>
+        <velicina>46</velicina>
+        <boja>crna</boja>
+        <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -74756,9 +74840,9 @@
     <marka>Flexy line</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <maloprodajnaCijena>22.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>22.99</cijenaZaJedinicuMjere>
     <barkod>1100110551511, 1100110551528, 1100110551535, 1100110551542, 1100110551559, 1100110551566</barkod>
     <eanBarkod>1100110551511, 1100110551528, 1100110551535, 1100110551542, 1100110551559, 1100110551566</eanBarkod>
     <baznaCijena>29.99</baznaCijena>
@@ -74819,9 +74903,9 @@
     <marka>Flexy line</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <maloprodajnaCijena>22.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>22.99</cijenaZaJedinicuMjere>
     <barkod>1100110551573, 1100110551580, 1100110551597, 1100110551603, 1100110551610, 1100110551627</barkod>
     <eanBarkod>1100110551573, 1100110551580, 1100110551597, 1100110551603, 1100110551610, 1100110551627</eanBarkod>
     <baznaCijena>29.99</baznaCijena>
@@ -77059,9 +77143,9 @@
     <marka>GAN&apos;S</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>40.99</maloprodajnaCijena>
+    <maloprodajnaCijena>32.99</maloprodajnaCijena>
     <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>40.99</cijenaZaJedinicuMjere>
+    <cijenaZaJedinicuMjere>32.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>44.99</baznaCijena>
@@ -98936,42 +99020,168 @@
       <varijanta>
         <sifra>H352_BLACKDOG-37</sifra>
         <velicina>37</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_BLACKDOG-38</sifra>
         <velicina>38</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
         <barkod></barkod>
         <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_BLACKDOG-39</sifra>
         <velicina>39</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_BLACKDOG-40</sifra>
         <velicina>40</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_BLACKDOG-41</sifra>
         <velicina>41</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
         <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_BLACKDOG-42</sifra>
         <velicina>42</velicina>
-        <boja>crna</boja>
+        <boja>crna]]&gt;&lt;![CDATA[sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
+    <sifra>H352_DOG</sifra>
+    <marka>HIT SHOES</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>26.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13048/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>H352_DOG-37</sifra>
+        <velicina>37</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_DOG-38</sifra>
+        <velicina>38</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_DOG-39</sifra>
+        <velicina>39</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_DOG-40</sifra>
+        <velicina>40</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_DOG-41</sifra>
+        <velicina>41</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_DOG-42</sifra>
+        <velicina>42</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
+    <sifra>H352_HEART</sifra>
+    <marka>HIT SHOES</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>26.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13050/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>H352_HEART-37</sifra>
+        <velicina>37</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_HEART-38</sifra>
+        <velicina>38</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_HEART-39</sifra>
+        <velicina>39</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_HEART-40</sifra>
+        <velicina>40</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_HEART-41</sifra>
+        <velicina>41</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_HEART-42</sifra>
+        <velicina>42</velicina>
+        <boja>sareno</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
@@ -99100,6 +99310,132 @@
         <boja>bijela</boja>
         <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
+    <sifra>H352_SOVA</sifra>
+    <marka>HIT SHOES</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>26.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13047/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>H352_SOVA-37</sifra>
+        <velicina>37</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVA-38</sifra>
+        <velicina>38</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVA-39</sifra>
+        <velicina>39</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVA-40</sifra>
+        <velicina>40</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVA-41</sifra>
+        <velicina>41</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVA-42</sifra>
+        <velicina>42</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>HIT SHOES ANATOMSKE KLOMPE</naziv>
+    <sifra>H352_SOVAW</sifra>
+    <marka>HIT SHOES</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>26.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>26.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>26.99</baznaCijena>
+    <datumBazneCijene>2026-12-30</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>26.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-13049/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>H352_SOVAW-37</sifra>
+        <velicina>37</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVAW-38</sifra>
+        <velicina>38</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVAW-39</sifra>
+        <velicina>39</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVAW-40</sifra>
+        <velicina>40</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVAW-41</sifra>
+        <velicina>41</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>H352_SOVAW-42</sifra>
+        <velicina>42</velicina>
+        <boja>sareno</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -162113,7 +162449,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>500_BLACK-42</sifra>
@@ -162190,7 +162526,7 @@
         <velicina>42</velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -164570,7 +164906,7 @@
         <velicina>41</velicina>
         <boja>bijela</boja>
         <barkod>1100110206237</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>V260_WHITE-42</sifra>
@@ -164927,6 +165263,76 @@
         <velicina>42</velicina>
         <boja>pink</boja>
         <barkod>1100110644725</barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>LEON ANATOMSKE KLOMPE</naziv>
+    <sifra>V263_WHITE</sifra>
+    <marka>LEON</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>34.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>42.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>42.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Dostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
+    <poveznica>https://woolf.hr/anatomske-klompe-proizvod-10160/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>V263_WHITE-36</sifra>
+        <velicina>36</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-37</sifra>
+        <velicina>37</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-38</sifra>
+        <velicina>38</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-39</sifra>
+        <velicina>39</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Dostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-40</sifra>
+        <velicina>40</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-41</sifra>
+        <velicina>41</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+      <varijanta>
+        <sifra>V263_WHITE-42</sifra>
+        <velicina>42</velicina>
+        <boja>bijela</boja>
+        <barkod></barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -165760,7 +166166,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -166733,7 +167139,7 @@
         <velicina>39</velicina>
         <boja>srebrna</boja>
         <barkod>1100110658777</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2022_N_SILVER-40</sifra>
@@ -169015,7 +169421,7 @@
         <velicina>42</velicina>
         <boja>zelena</boja>
         <barkod>1100110671394</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -185230,14 +185636,14 @@
     <marka>NALLAN</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>45.99</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>45.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>36.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>36.99</cijenaZaJedinicuMjere>
     <barkod>1100110640901, 1100110640918, 1100110640925, 1100110640932, 1100110640949, 1100110640956</barkod>
     <eanBarkod>1100110640901, 1100110640918, 1100110640925, 1100110640932, 1100110640949, 1100110640956</eanBarkod>
     <baznaCijena>39.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>45.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Žensko - Obuća - Anatomska obuća - Klompe</kategorija>
@@ -209859,6 +210265,34 @@
   </proizvod>
   <proizvod>
     <naziv>NEPROPUSNE BUCE</naziv>
+    <sifra>WLFP862025_BLACK</sifra>
+    <marka>NW</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>19.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>29.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>29.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Dječje - Obuća - Buce</kategorija>
+    <poveznica>https://woolf.hr/nepropusne-buce-proizvod-12202/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>WLFP862025_BLACK</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
+    <naziv>NEPROPUSNE BUCE</naziv>
     <sifra>WLFP852025_BLUE</sifra>
     <marka>NW</marka>
     <netoKolicina></netoKolicina>
@@ -231428,76 +231862,6 @@
         <boja>plava</boja>
         <barkod>1100110686251</barkod>
         <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>NW NEPROPUSNE BUCE</naziv>
-    <sifra>WLFP862025_BLACK</sifra>
-    <marka>NW</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>19.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>19.99</cijenaZaJedinicuMjere>
-    <barkod></barkod>
-    <eanBarkod></eanBarkod>
-    <baznaCijena>29.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>29.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Dječje - Obuća - Buce</kategorija>
-    <poveznica>https://woolf.hr/nepropusne-buce-proizvod-12202/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-31</sifra>
-        <velicina>31</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-32</sifra>
-        <velicina>32</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-33</sifra>
-        <velicina>33</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-34</sifra>
-        <velicina>34</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-35</sifra>
-        <velicina>35</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-36</sifra>
-        <velicina>36</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>WLFP862025_BLACK-37</sifra>
-        <velicina>37</velicina>
-        <boja>crna</boja>
-        <barkod></barkod>
-        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -293272,7 +293636,7 @@
         <velicina>38</velicina>
         <boja>cvjetna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4372_FLOW804BLK-39</sifra>
