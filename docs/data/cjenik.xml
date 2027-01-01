@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2026-12-31T06:05:30.496Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2027-01-01T06:05:50.178Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>109</brojPohrane>
-    <datumCjenika>31. 12. 2026.</datumCjenika>
+    <brojPohrane>110</brojPohrane>
+    <datumCjenika>01. 01. 2027.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -129,14 +129,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>129.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>129.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>109.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>109.00</cijenaZaJedinicuMjere>
     <barkod>6971669788346</barkod>
     <eanBarkod>6971669788346</eanBarkod>
     <baznaCijena>129.00</baznaCijena>
     <datumBazneCijene>2026-12-17</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>129.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -185,14 +185,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>149.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
     <barkod>6971669786397</barkod>
     <eanBarkod>6971669786397</eanBarkod>
     <baznaCijena>149.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -269,14 +269,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>249.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>209.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>209.00</cijenaZaJedinicuMjere>
     <barkod>6971669785024</barkod>
     <eanBarkod>6971669785024</eanBarkod>
     <baznaCijena>249.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>249.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -297,14 +297,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>219.00</maloprodajnaCijena>
-    <posebanOblikProdaje>NE</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>219.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>179.00</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>179.00</cijenaZaJedinicuMjere>
     <barkod>6971669785017</barkod>
     <eanBarkod>6971669785017</eanBarkod>
     <baznaCijena>219.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>219.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -325,14 +325,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>179.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>179.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>249.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
     <barkod>6971669784508</barkod>
     <eanBarkod>6971669784508</eanBarkod>
     <baznaCijena>249.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>249.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -353,14 +353,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>309.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>309.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>379.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>379.00</cijenaZaJedinicuMjere>
     <barkod>6971669784942</barkod>
     <eanBarkod>6971669784942</eanBarkod>
     <baznaCijena>369.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>379.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -381,14 +381,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>279.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>349.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
     <barkod>6971669784096</barkod>
     <eanBarkod>6971669784096</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -465,14 +465,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>309.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>309.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>379.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>379.00</cijenaZaJedinicuMjere>
     <barkod>6971669784331</barkod>
     <eanBarkod>6971669784331</eanBarkod>
     <baznaCijena>379.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>379.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -493,14 +493,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>329.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>329.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>399.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
     <barkod>6971669784331</barkod>
     <eanBarkod>6971669784331</eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -521,14 +521,14 @@
     <marka>70mai</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>359.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>359.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>449.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
     <barkod>6971669784386</barkod>
     <eanBarkod>6971669784386</eanBarkod>
     <baznaCijena>449.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>449.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Auto kamere</kategorija>
@@ -38451,7 +38451,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -42854,7 +42854,7 @@
         <velicina>41</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_BLACKWHT-42</sifra>
@@ -45920,7 +45920,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA200_WHITERWH-40</sifra>
@@ -71442,7 +71442,7 @@
         <velicina>39</velicina>
         <boja>zelena</boja>
         <barkod>1100110667526</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREEN-40</sifra>
@@ -71512,7 +71512,7 @@
         <velicina>39</velicina>
         <boja>siva</boja>
         <barkod>1100110667106</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>JPF370_GREY-40</sifra>
@@ -72425,14 +72425,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>999.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>0736649998438</barkod>
     <eanBarkod>0736649998438</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72453,14 +72453,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>999.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>0736649998469</barkod>
     <eanBarkod>0736649998469</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72481,14 +72481,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>1299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>1299.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1499.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1499.00</cijenaZaJedinicuMjere>
     <barkod>0736649998476</barkod>
     <eanBarkod>0736649998476</eanBarkod>
     <baznaCijena>1499.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1499.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72509,14 +72509,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>1299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>1299.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1499.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1499.00</cijenaZaJedinicuMjere>
     <barkod>0736649998490</barkod>
     <eanBarkod>0736649998490</eanBarkod>
     <baznaCijena>1499.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1499.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72565,14 +72565,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>999.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>0736649998520</barkod>
     <eanBarkod>0736649998520</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72593,14 +72593,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>999.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>0736649998506</barkod>
     <eanBarkod>0736649998506</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72621,14 +72621,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>999.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>0736649998513</barkod>
     <eanBarkod>0736649998513</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72649,14 +72649,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>1299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>1299.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1499.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1499.00</cijenaZaJedinicuMjere>
     <barkod>0736649998452</barkod>
     <eanBarkod>0736649998452</eanBarkod>
     <baznaCijena>1499.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1499.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -72677,14 +72677,14 @@
     <marka>Eletronbike</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>1299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>1299.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1499.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1499.00</cijenaZaJedinicuMjere>
     <barkod>0736649998445</barkod>
     <eanBarkod>0736649998445</eanBarkod>
     <baznaCijena>1499.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1499.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Električni motocikli</kategorija>
@@ -75404,7 +75404,7 @@
         <velicina>39</velicina>
         <boja>bijela</boja>
         <barkod>1100110591371</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_FLOWER-40</sifra>
@@ -78596,7 +78596,7 @@
         <velicina>42</velicina>
         <boja>sareno</boja>
         <barkod>1100110533760</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
   </proizvod>
@@ -115377,14 +115377,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>119.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>149.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>149.00</cijenaZaJedinicuMjere>
     <barkod>6946499311330</barkod>
     <eanBarkod>6946499311330</eanBarkod>
     <baznaCijena>149.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>149.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115545,14 +115545,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>249.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>369.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>369.00</cijenaZaJedinicuMjere>
     <barkod>6946499309924</barkod>
     <eanBarkod>6946499309924</eanBarkod>
     <baznaCijena>369.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>369.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115573,14 +115573,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>259.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>259.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>349.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
     <barkod>6946499312177</barkod>
     <eanBarkod>6946499312177</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115601,14 +115601,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>329.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>329.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>449.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
     <barkod>6946499314911</barkod>
     <eanBarkod>6946499314911</eanBarkod>
     <baznaCijena>449.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>449.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115685,14 +115685,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>89.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>89.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>119.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>119.00</cijenaZaJedinicuMjere>
     <barkod>6946499308446</barkod>
     <eanBarkod>6946499308446</eanBarkod>
     <baznaCijena>119.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>119.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115741,14 +115741,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>199.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>199.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>289.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>289.00</cijenaZaJedinicuMjere>
     <barkod>6946499308903</barkod>
     <eanBarkod>6946499308903</eanBarkod>
     <baznaCijena>289.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>289.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -115825,14 +115825,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>279.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>349.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
     <barkod>6946499318766</barkod>
     <eanBarkod>6946499318766</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-10-07</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Pročišćivači i ventilatori</kategorija>
@@ -115909,14 +115909,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>399.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>599.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>599.00</cijenaZaJedinicuMjere>
     <barkod>6946499316496</barkod>
     <eanBarkod>6946499316496</eanBarkod>
     <baznaCijena>599.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>599.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Ručni usisavači</kategorija>
@@ -116133,14 +116133,14 @@
     <marka>JIMMY</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>299.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>299.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>399.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Kućna pomagala</kategorija>
@@ -121870,104 +121870,6 @@
         <velicina>46</velicina>
         <boja>bijela</boja>
         <barkod>1100110528223</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-    </varijante>
-  </proizvod>
-  <proizvod>
-    <naziv>KAPPA TENISICE JONSCHA</naziv>
-    <sifra>243317_WHITE</sifra>
-    <marka>KAPPA</marka>
-    <netoKolicina></netoKolicina>
-    <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
-    <barkod>1100110597762, 1100110597779, 1100110597786, 1100110597793, 1100110597809, 1100110597816, 1100110597823, 1100110597830, 1100110597847, 1100110597854, 1100110597861</barkod>
-    <eanBarkod>1100110597762, 1100110597779, 1100110597786, 1100110597793, 1100110597809, 1100110597816, 1100110597823, 1100110597830, 1100110597847, 1100110597854, 1100110597861</eanBarkod>
-    <baznaCijena>54.99</baznaCijena>
-    <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
-    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
-    <dostupnost>Dostupno</dostupnost>
-    <kategorija>Žensko - Obuća - Tenisice</kategorija>
-    <poveznica>https://woolf.hr/tenisice-jonscha-proizvod-10790/</poveznica>
-    <varijante>
-      <varijanta>
-        <sifra>243317_WHITE-36</sifra>
-        <velicina>36</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597762</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-37</sifra>
-        <velicina>37</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597779</barkod>
-        <dostupnost>Dostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-38</sifra>
-        <velicina>38</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597786</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-39</sifra>
-        <velicina>39</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597793</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-40</sifra>
-        <velicina>40</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597809</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-41</sifra>
-        <velicina>41</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597816</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-42</sifra>
-        <velicina>42</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597823</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-43</sifra>
-        <velicina>43</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597830</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-44</sifra>
-        <velicina>44</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597847</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-45</sifra>
-        <velicina>45</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597854</barkod>
-        <dostupnost>Nedostupno</dostupnost>
-      </varijanta>
-      <varijanta>
-        <sifra>243317_WHITE-46</sifra>
-        <velicina>46</velicina>
-        <boja>bijela</boja>
-        <barkod>1100110597861</barkod>
         <dostupnost>Nedostupno</dostupnost>
       </varijanta>
     </varijante>
@@ -162071,7 +161973,7 @@
         <velicina>39</velicina>
         <boja>crna</boja>
         <barkod>1100110707550</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>300_BLACK-40</sifra>
@@ -165823,7 +165725,7 @@
         <velicina>37</velicina>
         <boja>crna</boja>
         <barkod>1100110707628</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>902_BLACK-38</sifra>
@@ -167370,7 +167272,7 @@
         <velicina>36</velicina>
         <boja>bijela</boja>
         <barkod>1100110709080</barkod>
-        <dostupnost>Nedostupno</dostupnost>
+        <dostupnost>Dostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>2023_WHITE_L-37</sifra>
@@ -169603,7 +169505,7 @@
         <velicina>43</velicina>
         <boja>crna</boja>
         <barkod>1100110473752</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>PU100_M_BLACK-44</sifra>
@@ -185857,7 +185759,7 @@
         <velicina>36</velicina>
         <boja>bez</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>NPF352_A24-37</sifra>
@@ -187253,14 +187155,14 @@
     <marka></marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>599.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>599.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>799.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>799.00</baznaCijena>
     <datumBazneCijene>2026-10-08</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>799.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Robotski usisavači</kategorija>
@@ -187477,14 +187379,14 @@
     <marka>NARWAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>949.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>949.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1299.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1299.00</cijenaZaJedinicuMjere>
     <barkod>6972075738536</barkod>
     <eanBarkod>6972075738536</eanBarkod>
     <baznaCijena>1299.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1299.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Robotski usisavači</kategorija>
@@ -187533,14 +187435,14 @@
     <marka>NARWAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>799.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>999.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
     <barkod>6972075737713</barkod>
     <eanBarkod>6972075737713</eanBarkod>
     <baznaCijena>999.00</baznaCijena>
     <datumBazneCijene>2026-10-08</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>999.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Robotski usisavači</kategorija>
@@ -187673,14 +187575,14 @@
     <marka>NARWAL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>549.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>549.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>799.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
     <barkod>6972075735047</barkod>
     <eanBarkod>6972075735047</eanBarkod>
     <baznaCijena>799.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>799.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Pametan dom - Robotski usisavači</kategorija>
@@ -225701,7 +225603,7 @@
         <velicina>39</velicina>
         <boja>plava</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>668_NAVY-40</sifra>
@@ -250155,14 +250057,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>79.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>79.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>79.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>79.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250183,14 +250085,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>79.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>79.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>79.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>79.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250211,14 +250113,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>49.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>79.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>79.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>79.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>79.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250491,14 +250393,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>59.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>59.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>79.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>79.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>79.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>79.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250743,14 +250645,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>199.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>199.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>279.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
     <barkod>6975069307244</barkod>
     <eanBarkod>6975069307244</eanBarkod>
     <baznaCijena>279.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>279.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250771,14 +250673,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>699.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>699.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>1099.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>1099.00</cijenaZaJedinicuMjere>
     <barkod>6975069305523</barkod>
     <eanBarkod>6975069305523</eanBarkod>
     <baznaCijena>1099.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>1099.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250827,14 +250729,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>17.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>17.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>23.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>23.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>23.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>23.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250855,14 +250757,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>34.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>34.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>44.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>44.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>44.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>44.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250883,14 +250785,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>449.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>449.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>599.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>599.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>599.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>599.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -250995,14 +250897,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>69.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>69.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>99.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>99.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>99.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>99.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -251079,14 +250981,14 @@
     <marka>Petkit</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>24.99</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>24.99</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>39.99</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>39.99</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>39.99</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>39.99</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Uređaji - TEHNIKA - Kućni ljubimci</kategorija>
@@ -348794,6 +348696,34 @@
     </varijante>
   </proizvod>
   <proizvod>
+    <naziv>TENISICE JONSCHA</naziv>
+    <sifra>243317_WHITE</sifra>
+    <marka>KAPPA</marka>
+    <netoKolicina></netoKolicina>
+    <jedinicaMjere>kom</jedinicaMjere>
+    <maloprodajnaCijena>49.99</maloprodajnaCijena>
+    <posebanOblikProdaje>DA</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>49.99</cijenaZaJedinicuMjere>
+    <barkod></barkod>
+    <eanBarkod></eanBarkod>
+    <baznaCijena>54.99</baznaCijena>
+    <datumBazneCijene>2026-09-10</datumBazneCijene>
+    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <redovnaCijenaPrijeAkcije>54.99</redovnaCijenaPrijeAkcije>
+    <dostupnost>Nedostupno</dostupnost>
+    <kategorija>Žensko - Obuća - Tenisice</kategorija>
+    <poveznica>https://woolf.hr/tenisice-jonscha-proizvod-10790/</poveznica>
+    <varijante>
+      <varijanta>
+        <sifra>243317_WHITE</sifra>
+        <velicina></velicina>
+        <boja></boja>
+        <barkod></barkod>
+        <dostupnost>Nedostupno</dostupnost>
+      </varijanta>
+    </varijante>
+  </proizvod>
+  <proizvod>
     <naziv>TENISICE JOSS</naziv>
     <sifra>S31830_KK001</sifra>
     <marka>CHAMPION</marka>
@@ -388664,14 +388594,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>279.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>399.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Sobni bicikli</kategorija>
@@ -388692,14 +388622,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>799.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>799.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>999.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>999.00</cijenaZaJedinicuMjere>
     <barkod></barkod>
     <eanBarkod></eanBarkod>
     <baznaCijena>999.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>999.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
@@ -388720,14 +388650,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>189.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>189.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>279.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
     <barkod>6971300262358</barkod>
     <eanBarkod>6971300262358</eanBarkod>
     <baznaCijena>279.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>279.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Sobni bicikli</kategorija>
@@ -388776,14 +388706,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>549.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>549.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>699.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>699.00</cijenaZaJedinicuMjere>
     <barkod>6971300262167</barkod>
     <eanBarkod>6971300262167</eanBarkod>
     <baznaCijena>699.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>699.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Sobni bicikli</kategorija>
@@ -388832,14 +388762,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>279.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>279.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>399.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>399.00</cijenaZaJedinicuMjere>
     <barkod>6971300260989</barkod>
     <eanBarkod>6971300260989</eanBarkod>
     <baznaCijena>399.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>399.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Sobni bicikli</kategorija>
@@ -388888,14 +388818,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>529.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>529.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>699.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>699.00</cijenaZaJedinicuMjere>
     <barkod>6971300262693</barkod>
     <eanBarkod>6971300262693</eanBarkod>
     <baznaCijena>699.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>699.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
@@ -388916,14 +388846,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>269.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>269.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>349.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>349.00</cijenaZaJedinicuMjere>
     <barkod>6971300262747</barkod>
     <eanBarkod>6971300262747</eanBarkod>
     <baznaCijena>349.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>349.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Nedostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
@@ -388944,14 +388874,14 @@
     <marka>YESOUL</marka>
     <netoKolicina></netoKolicina>
     <jedinicaMjere>kom</jedinicaMjere>
-    <maloprodajnaCijena>189.00</maloprodajnaCijena>
-    <posebanOblikProdaje>DA</posebanOblikProdaje>
-    <cijenaZaJedinicuMjere>189.00</cijenaZaJedinicuMjere>
+    <maloprodajnaCijena>249.00</maloprodajnaCijena>
+    <posebanOblikProdaje>NE</posebanOblikProdaje>
+    <cijenaZaJedinicuMjere>249.00</cijenaZaJedinicuMjere>
     <barkod>6971300262730</barkod>
     <eanBarkod>6971300262730</eanBarkod>
     <baznaCijena>249.00</baznaCijena>
     <datumBazneCijene>2026-09-10</datumBazneCijene>
-    <nazivPosebnogOblikaProdaje>Akcija</nazivPosebnogOblikaProdaje>
+    <nazivPosebnogOblikaProdaje></nazivPosebnogOblikaProdaje>
     <redovnaCijenaPrijeAkcije>249.00</redovnaCijenaPrijeAkcije>
     <dostupnost>Dostupno</dostupnost>
     <kategorija>Fitnes - SPRAVE I DODACI - Sprave - Trake za hodanje i trčanje</kategorija>
