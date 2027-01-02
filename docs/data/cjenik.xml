@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cjenik vrsta="ROBA" datumVrijeme="2027-01-01T06:05:50.178Z" valuta="EUR">
+<cjenik vrsta="ROBA" datumVrijeme="2027-01-02T06:05:30.166Z" valuta="EUR">
   <zaglavlje>
     <naziv>Woolf d.o.o.</naziv>
     <oib>45374311169</oib>
@@ -8,8 +8,8 @@
     <oznakaProdajnogMjesta>160</oznakaProdajnogMjesta>
     <brojSkladista>02</brojSkladista>
     <vrstaCjenika>ROBA</vrstaCjenika>
-    <brojPohrane>110</brojPohrane>
-    <datumCjenika>01. 01. 2027.</datumCjenika>
+    <brojPohrane>111</brojPohrane>
+    <datumCjenika>02. 01. 2027.</datumCjenika>
   </zaglavlje>
   <proizvod>
     <naziv>40 U 1 MULTI FUNKCIONALNA SPRAVA ZA VJEŽBANJE</naziv>
@@ -43050,7 +43050,7 @@
         <velicina>39</velicina>
         <boja></boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>AA01_PERLAWHT-40</sifra>
@@ -75334,7 +75334,7 @@
         <velicina>39</velicina>
         <boja>broncana</boja>
         <barkod>1100110715661</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>D_300_BRONZE-40</sifra>
@@ -99232,7 +99232,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>H352_LEPTIR-41</sifra>
@@ -165361,7 +165361,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110483942</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>360_BLACK-41</sifra>
@@ -174713,7 +174713,7 @@
         <velicina>44</velicina>
         <boja>crna</boja>
         <barkod></barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>RAYSE_BLACK-45</sifra>
@@ -236670,7 +236670,7 @@
         <velicina>45</velicina>
         <boja>siva</boja>
         <barkod>1100110699077</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>W7035A_SIVA-46</sifra>
@@ -292432,7 +292432,7 @@
         <velicina>40</velicina>
         <boja>crna</boja>
         <barkod>1100110538390</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>1350_1BLACK-41</sifra>
@@ -293223,7 +293223,7 @@
         <velicina>40</velicina>
         <boja>bijela</boja>
         <barkod>1100110546197</barkod>
-        <dostupnost>Dostupno</dostupnost>
+        <dostupnost>Nedostupno</dostupnost>
       </varijanta>
       <varijanta>
         <sifra>4350_HEARTS-41</sifra>

@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2027-01-01T06:05:50.178Z",
+  "updatedAt": "2027-01-02T06:05:30.166Z",
   "retentionDays": 30,
-  "lastSequence": 110,
+  "lastSequence": 111,
   "entries": [
+    {
+      "date": "2027-01-02",
+      "csvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_ROBA_111_20270102_0705.csv",
+      "xmlFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_ROBA_111_20270102_0705.xml",
+      "generatedAt": "2027-01-02T06:05:30.166Z",
+      "products": 12551,
+      "variants": 18650,
+      "uslugeCsvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_111_20270102_0705.csv",
+      "uslugeXmlFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_111_20270102_0705.xml",
+      "usluge": 11
+    },
     {
       "date": "2027-01-01",
       "csvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_ROBA_110_20270101_0705.csv",
@@ -342,17 +353,6 @@
       "variants": 18715,
       "uslugeCsvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_80_20261203_0632.csv",
       "uslugeXmlFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_80_20261203_0632.xml",
-      "usluge": 10
-    },
-    {
-      "date": "2026-12-02",
-      "csvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_ROBA_79_20261202_0115.csv",
-      "xmlFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_ROBA_79_20261202_0115.xml",
-      "generatedAt": "2026-12-02T00:15:31.837Z",
-      "products": 12533,
-      "variants": 18722,
-      "uslugeCsvFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_79_20261202_0115.csv",
-      "uslugeXmlFilename": "45374311169_Webshop_Ograda-14-Vratisinec_160_USLUGE_79_20261202_0115.xml",
       "usluge": 10
     }
   ]
